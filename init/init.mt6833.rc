@@ -229,6 +229,9 @@ on post-fs-data
     wait_for_prop vendor.all.modules.ready 1
     write /proc/bootprof "modprobe: Load_Module_DONE"
 
+    # AudioDump
+    mkdir /data/vendor/audiohal
+
     # zram
     #swapon_all /vendor/etc/fstab.enableswap
 
