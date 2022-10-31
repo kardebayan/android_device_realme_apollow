@@ -7,6 +7,7 @@
 DEVICE_PATH := device/realme/apollow
 
 # API levels
+BOARD_SHIPPING_API_LEVEL := 30
 PRODUCT_SHIPPING_API_LEVEL := 30
 
 # Audio
