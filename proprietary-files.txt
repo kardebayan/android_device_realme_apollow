@@ -65,7 +65,6 @@ vendor/lib/libvow_ap_test_ha.so
 vendor/lib/libvow_ap_test_hh.so
 vendor/lib/libvow_ap_test_nn.so
 vendor/lib/mt6833/libmtk_drvb.so;SYMLINK=vendor/lib/libmtk_drvb.so
-vendor/lib/soundfx/libaudiopreprocessing_mtk.so
 vendor/lib/vendor.mediatek.hardware.audio@7.1.so
 vendor/lib64/audio_common-aidl-cpp.so
 vendor/lib64/hw/audio.primary.mt6833.so
@@ -115,7 +114,6 @@ vendor/lib64/libvow_ap_test_ha.so
 vendor/lib64/libvow_ap_test_hh.so
 vendor/lib64/libvow_ap_test_nn.so
 vendor/lib64/mt6833/libmtk_drvb.so;SYMLINK=vendor/lib64/libmtk_drvb.so
-vendor/lib64/soundfx/libaudiopreprocessing_mtk.so
 vendor/lib64/vendor.mediatek.hardware.audio@7.1.so
 
 # Audio (configs)

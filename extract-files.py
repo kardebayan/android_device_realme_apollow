@@ -159,6 +159,8 @@ blob_fixups: blob_fixups_user_type = {
         'vendor/lib64/librt_extamp_intf.so',
     ): blob_fixup()
         .replace_needed('libtinyxml2.so', 'libtinyxml2-v34.so'),
+    ('odm/etc/audio_effects.xml', 'vendor/etc/audio_effects.xml'): blob_fixup()
+        .regex_replace('libaudiopreprocessing_mtk.so', 'libaudiopreprocessing.so'),
 }  # fmt: skip
 
 module = ExtractUtilsModule(
