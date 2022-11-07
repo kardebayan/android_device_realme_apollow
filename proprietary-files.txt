@@ -37,10 +37,8 @@ vendor/lib/liboplus_audio_config.so
 vendor/lib/libspeech_enh_lib.so;FIX_SONAME
 vendor/lib/libspeechparser_vendor.so
 vendor/lib/libvow_ap_test_aa.so
-vendor/lib/soundfx/libaudiopreprocessing_mtk.so
 vendor/lib/vendor.mediatek.hardware.audio@7.1.so
 vendor/lib64/libbwc.so
-vendor/lib64/soundfx/libaudiopreprocessing_mtk.so
 
 # Audio (Aurisys)
 odm/etc/audio/aurisys_config/aurisys_config.xml
