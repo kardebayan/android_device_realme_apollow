@@ -40,6 +40,9 @@ TARGET_COPY_OUT_VENDOR := vendor
 # Platform
 TARGET_BOARD_PLATFORM := mt6833
 
+# Releasetools
+TARGET_RELEASETOOLS_EXTENSIONS := $(DEVICE_PATH)
+
 # SEPolicy
 include device/mediatek/sepolicy_vndr/SEPolicy.mk
 
