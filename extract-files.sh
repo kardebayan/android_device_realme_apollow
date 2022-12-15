@@ -81,6 +81,9 @@ function blob_fixup() {
         vendor/bin/hw/android.hardware.gnss-service.mediatek|vendor/lib64/hw/android.hardware.gnss-impl-mediatek.so)
             "${PATCHELF}" --replace-needed "android.hardware.gnss-V1-ndk_platform.so" "android.hardware.gnss-V1-ndk.so" "${2}"
             ;;
+        vendor/bin/mtk_agpsd)
+            "${PATCHELF}" --replace-needed "libcrypto.so" "libcrypto-v32.so" "${2}"
+            ;;
         vendor/etc/vintf/manifest/manifest_media_c2_V1_2_default.xml)
             sed -i 's/1.1/1.2/g' "${2}"
             ;;
