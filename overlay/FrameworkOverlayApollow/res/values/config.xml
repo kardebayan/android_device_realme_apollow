@@ -19,10 +19,6 @@
     <dimen name="status_bar_height_landscape">28dp</dimen>
     <dimen name="quick_qs_offset_height">48dp</dimen>
 
-    <!-- Refresh rate -->
-    <integer name="config_defaultPeakRefreshRate">61</integer>
-    <integer name="config_defaultRefreshRate">61</integer>
-
     <!-- Doze -->
     <integer name="config_screenBrightnessDoze">5</integer>
     <string name="config_dozeComponent" translatable="false">com.android.systemui/com.android.systemui.doze.DozeService</string>
