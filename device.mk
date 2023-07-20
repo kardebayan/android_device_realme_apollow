@@ -161,6 +161,7 @@ PRODUCT_ENFORCE_RRO_TARGETS := *
 PRODUCT_PACKAGES += \
     FrameworkOverlayApollow \
     FrameworkOverlayApollowProduct \
+    SettingsOverlayApollow \
     SystemUIOverlayApollow
 
 # Soong namespaces
