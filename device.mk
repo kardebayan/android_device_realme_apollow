@@ -98,6 +98,7 @@ PRODUCT_COPY_FILES += \
 # Overlays
 PRODUCT_PACKAGES += \
     FrameworkOverlayApollow \
+    SettingsOverlayApollow \
     SystemUIOverlayApollow
 
 # Project ID Quota
