@@ -2,6 +2,9 @@
 persist.vendor.connsys.fm_chipid=mt6631_6635
 ro.vendor.mediatek.platform=MT6833
 
+# Bluetooth
+bluetooth.device.default_name=realme 8s 5G
+
 # Camera
 camera.disable_zsl_mode=1
 persist.vendor.camera3.pipeline.bufnum.base.imgo=4
