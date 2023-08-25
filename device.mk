@@ -160,6 +160,7 @@ PRODUCT_PACKAGES += \
     CarrierConfigOverlayApollow \
     FrameworkOverlayApollow \
     SettingsOverlayApollow \
+    SettingsProviderOverlayApollow \
     SystemUIOverlayApollow
 
 # Power
