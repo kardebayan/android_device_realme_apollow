@@ -60,6 +60,7 @@ TARGET_KERNEL_SOURCE := kernel/realme/apollow
 TARGET_KERNEL_CONFIG := \
     k6833v1_64_k419_defconfig \
     apollow.config
+TARGET_KERNEL_NO_GCC := true
 
 BOARD_INCLUDE_DTB_IN_BOOTIMG := true
 BOARD_DTB_CFG := $(DEVICE_PATH)/configs/dtb/dtb.cfg
