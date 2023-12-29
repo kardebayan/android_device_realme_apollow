@@ -130,6 +130,8 @@ blob_fixups: blob_fixups_user_type = {
         .add_needed('liblog.so'),
     'vendor/lib64/libmnl.so': blob_fixup()
         .add_needed('libcutils.so'),
+    ('vendor/bin/mnld', 'vendor/lib/libaalservice.so', 'vendor/lib64/libaalservice.so', 'vendor/lib/libcam.utils.sensorprovider.so', 'vendor/lib64/libcam.utils.sensorprovider.so', 'vendor/lib/liboplus_mtkcam_lightsensorprovider.so', 'vendor/lib64/liboplus_mtkcam_lightsensorprovider.so'): blob_fixup()
+        .add_needed('libshim_sensors.so'),
 }  # fmt: skip
 
 module = ExtractUtilsModule(
