@@ -189,6 +189,12 @@ function blob_fixup() {
         vendor/lib64/libmnl.so)
             grep -q "libcutils.so" "${2}" || "${PATCHELF}" --add-needed "libcutils.so" "${2}"
             ;;
+        vendor/bin/mnld|\
+        vendor/lib*/libaalservice.so|\
+        vendor/lib*/libcam.utils.sensorprovider.so|\
+        vendor/lib*/liboplus_mtkcam_lightsensorprovider.so)
+            "${PATCHELF}" --add-needed "libshim_sensors.so" "${2}"
+            ;;
     esac
 }
 
