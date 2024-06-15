@@ -102,6 +102,7 @@ PRODUCT_PACKAGES += \
     android.hardware.wifi-service \
     libwifi-hal-wrapper \
     wlan_assistant \
+    wpa_supplicant \
     TetheringOverlayApollow \
     WifiOverlayApollow
 
