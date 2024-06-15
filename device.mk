@@ -180,6 +180,8 @@ PRODUCT_PACKAGES += \
 
 # WiFi
 PRODUCT_PACKAGES += \
+    wpa_cli \
+    wpa_supplicant \
     android.hardware.wifi@1.5.vendor \
     libkeystore-wifi-hidl \
     TetheringOverlayApollow \
