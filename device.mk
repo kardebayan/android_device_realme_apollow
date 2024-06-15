@@ -189,6 +189,8 @@ PRODUCT_PACKAGES += \
 
 # WiFi
 PRODUCT_PACKAGES += \
+    hostapd \
+    hostapd_cli \
     wpa_cli \
     wpa_supplicant \
     android.hardware.wifi@1.5.vendor \
