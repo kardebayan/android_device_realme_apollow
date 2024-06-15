@@ -110,6 +110,8 @@ PRODUCT_COPY_FILES += \
 
 # WiFi
 PRODUCT_PACKAGES += \
+    hostapd \
+    hostapd_cli \
     wpa_cli \
     wpa_supplicant \
     TetheringOverlayApollow \
