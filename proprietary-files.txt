@@ -2761,13 +2761,10 @@ vendor/bin/vpud
 vendor/etc/init/android.hardware.media.c2@1.2-mediatek.rc
 vendor/etc/init/vendor.mediatek.hardware.mmagent@1.1-service.rc
 vendor/etc/init/vpud.rc
-vendor/etc/media_codecs.xml
 vendor/etc/media_codecs_c2.xml
-vendor/etc/media_codecs_mediatek_audio.xml
 vendor/etc/media_codecs_mediatek_video.xml
 vendor/etc/media_codecs_performance.xml
 vendor/etc/media_profiles_V1_0.xml
-vendor/etc/mtk_omx_core.cfg
 vendor/etc/mtk_platform_codecs_config.xml
 vendor/etc/seccomp_policy/android.hardware.media.c2@1.2-extended-seccomp-policy
 vendor/etc/seccomp_policy/android.hardware.media.c2@1.2-mediatek-seccomp-policy
@@ -2779,14 +2776,7 @@ vendor/lib/libAVCSecureVencCA.so
 vendor/lib/libDefaultFpsActor.so
 vendor/lib/libFrameRecord.so
 vendor/lib/libHEVCdec_sa.ca7.android.so;DISABLE_CHECKELF
-vendor/lib/libMtkOmxAdpcmDec.so
-vendor/lib/libMtkOmxAlacDec.so
-vendor/lib/libMtkOmxApeDec.so
-vendor/lib/libMtkOmxCore.so
-vendor/lib/libMtkOmxGsmDec.so
-vendor/lib/libMtkOmxMp3Dec.so
 vendor/lib/libNoFpsActor.so
-vendor/lib/libadpcmdec_mtk.so
 vendor/lib/libgz_gp_client.so
 vendor/lib/libgz_uree.so
 vendor/lib/libh264dec_customize.so
@@ -2795,12 +2785,10 @@ vendor/lib/libh264dec_sd.ca7.so;DISABLE_CHECKELF
 vendor/lib/libh264dec_se.ca7.so;DISABLE_CHECKELF
 vendor/lib/libh264enc_sa.ca7.so;DISABLE_CHECKELF
 vendor/lib/libhevce_sb.ca7.android.so;DISABLE_CHECKELF
-vendor/lib/libmp3dec_mtk.so
 vendor/lib/libmp4enc_sa.ca7.so;DISABLE_CHECKELF
 vendor/lib/libmp4enc_xa.ca7.so;DISABLE_CHECKELF
 vendor/lib/libmtkperf_client_vendor.so
 vendor/lib/libpowerhalwrap_vendor.so
-vendor/lib/libstagefrighthw.so
 vendor/lib/libthha.so;DISABLE_CHECKELF
 vendor/lib/libvcodec_oal.so;DISABLE_CHECKELF
 vendor/lib/libvcodec_utility.so
@@ -2812,7 +2800,6 @@ vendor/lib/libvpud_vcodec.so
 vendor/lib64/libAVCSecureVencCA.so
 vendor/lib64/libDefaultFpsActor.so
 vendor/lib64/libFrameRecord.so
-vendor/lib64/libMtkOmxCore.so
 vendor/lib64/libNoFpsActor.so
 vendor/lib64/libadpcmdec_mtk.so
 vendor/lib64/libcodec2_hidl@1.0.so:vendor/lib64/libcodec2_hidl@1.0-v31.so;FIX_SONAME
@@ -2838,7 +2825,6 @@ vendor/lib64/libhevce_sb.ca7.android.so;DISABLE_CHECKELF
 vendor/lib64/libmmagent.so
 vendor/lib64/libmp3dec_mtk.so
 vendor/lib64/libsfplugin_ccodec_utils.so:vendor/lib64/libsfplugin_ccodec_utils-v31.so;FIX_SONAME
-vendor/lib64/libstagefrighthw.so
 vendor/lib64/libthha.so;DISABLE_CHECKELF
 vendor/lib64/libvcodec_oal.so;DISABLE_CHECKELF
 
