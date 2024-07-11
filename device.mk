@@ -134,13 +134,6 @@ PRODUCT_PACKAGES += \
     android.hardware.media.omx@1.0-service \
     libavservices_minijail_vendor
 
-PRODUCT_PACKAGES += \
-    libstagefright_softomx_plugin.vendor
-
-PRODUCT_COPY_FILES += \
-    frameworks/av/media/libstagefright/data/media_codecs_google_audio.xml:$(TARGET_COPY_OUT_VENDOR)/etc/media_codecs_google_audio.xml \
-    frameworks/av/media/libstagefright/data/media_codecs_google_video_le.xml:$(TARGET_COPY_OUT_VENDOR)/etc/media_codecs_google_video_le.xml
-
 # Overlays
 PRODUCT_ENFORCE_RRO_TARGETS := *
 
