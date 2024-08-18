@@ -1047,6 +1047,9 @@ on property:sys.boot_completed=1
     write /sys/block/dm-5/queue/read_ahead_kb 128
     start readahead_init
 
+on property:sys.boot_completed=1
+    restart android-hardware-media-c2-hal-1-2
+
 # start EAS+
 on property:sys.boot_completed=1
 
