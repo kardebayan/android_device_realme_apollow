@@ -179,6 +179,16 @@ function blob_fixup() {
         vendor/lib64/libsfplugin_ccodec_utils-v31.so)
             "${PATCHELF}" --replace-needed "libcodec2_vndk.so" "libcodec2_vndk-v31.so" "${2}"
             ;;
+        vendor/lib*/lib3a.ae.stat.so|\
+        vendor/lib*/lib3a.flash.so|\
+        vendor/lib*/lib3a.sensors.color.so|\
+        vendor/lib*/lib3a.sensors.flicker.so|\
+        vendor/lib*/libaaa_ltm.so)
+            grep -q "liblog.so" "${2}" || "${PATCHELF}" --add-needed "liblog.so" "${2}"
+            ;;
+        vendor/lib64/libmnl.so)
+            grep -q "libcutils.so" "${2}" || "${PATCHELF}" --add-needed "libcutils.so" "${2}"
+            ;;
     esac
 }
 
