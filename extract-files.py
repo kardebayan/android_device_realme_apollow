@@ -126,6 +126,10 @@ blob_fixups: blob_fixups_user_type = {
         .replace_needed('libstagefright_foundation.so', 'libstagefright_foundation-v33.so'),
     'vendor/lib64/libsfplugin_ccodec_utils-v31.so': blob_fixup()
         .replace_needed('libcodec2_vndk.so', 'libcodec2_vndk-v31.so'),
+    ('vendor/lib/lib3a.ae.stat.so', 'vendor/lib64/lib3a.ae.stat.so', 'vendor/lib/lib3a.flash.so', 'vendor/lib64/lib3a.flash.so', 'vendor/lib/lib3a.sensors.color.so', 'vendor/lib64/lib3a.sensors.color.so', 'vendor/lib/lib3a.sensors.flicker.so', 'vendor/lib64/lib3a.sensors.flicker.so', 'vendor/lib/libaaa_ltm.so', 'vendor/lib64/libaaa_ltm.so'): blob_fixup()
+        .add_needed('liblog.so'),
+    'vendor/lib64/libmnl.so': blob_fixup()
+        .add_needed('libcutils.so'),
 }  # fmt: skip
 
 module = ExtractUtilsModule(
