@@ -73,6 +73,9 @@ ro.vendor.wlan.standalone.log=y
 vendor.bluetooth.ldac.abr=true
 vendor.connsys.driver.ready=no
 
+# Crypto
+ro.crypto.volume.filenames_mode=aes-256-cts
+
 # Display
 debug.mediatek.appgamepq_compress=1
 debug.mediatek.disp_decompress=1
