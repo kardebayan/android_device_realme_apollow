@@ -5,5 +5,8 @@ ro.oplus.camera.video_beauty.prefix=oplus.video.beauty.
 # Dalvik
 dalvik.vm.ps-min-first-save-ms=3000
 
+# Display
+sys.brightness.disable_gamma_conversion=true
+
 # Misc
 persist.sys.disable_rescue=true
