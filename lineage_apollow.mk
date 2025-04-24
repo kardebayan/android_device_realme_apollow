@@ -25,8 +25,9 @@ PRODUCT_MODEL := RMX3381
 PRODUCT_GMS_CLIENTID_BASE := android-oppo
 
 PRODUCT_BUILD_PROP_OVERRIDES += \
-    TARGET_DEVICE=RE58A0L1 \
-    TARGET_PRODUCT=RMX3381 \
-    PRIVATE_BUILD_DESC="sys_mssi_64_cn_armv82-user 13 TP1A.220905.001 1717491679043 release-keys"
-
-BUILD_FINGERPRINT := realme/RMX3381/RE58A0L1:13/TP1A.220905.001/R.1863996-135f3:user/release-keys
+    BuildDesc="sys_mssi_64_cn_armv82-user 13 TP1A.220905.001 1717491679043 release-keys" \
+    BuildFingerprint=realme/RMX3381/RE58A0L1:13/TP1A.220905.001/R.1863996-135f3:user/release-keys \
+    SystemModel=RE58A0L1 \
+    SystemName=RMX3381 \
+    ProductModel=RE58A0L1 \
+    DeviceProduct=RMX3381
