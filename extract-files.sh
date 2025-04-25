@@ -204,6 +204,9 @@ function blob_fixup() {
         vendor/lib*/libsysenv.so)
             grep -q "libbase_shim.so" "${2}" || "${PATCHELF}" --add-needed "libbase_shim.so" "${2}"
             ;;
+        vendor/lib64/hw/hwcomposer.mt6833.so)
+            grep -q "libprocessgroup_shim.so" "${2}" || "${PATCHELF}" --add-needed "libprocessgroup_shim.so" "${2}"
+            ;;
         vendor/bin/mnld|\
         vendor/lib*/libaalservice.so|\
         vendor/lib*/libcam.utils.sensorprovider.so|\
