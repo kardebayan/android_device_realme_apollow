@@ -60,7 +60,7 @@ vendor/lib/libnvram_sec.so
 vendor/lib/libnxp_extamp_intf.so
 vendor/lib/liboplus_audio_config.so
 vendor/lib/librt_extamp_intf.so
-vendor/lib/libspeech_enh_lib.so
+vendor/lib/libspeech_enh_lib.so;FIX_SONAME
 vendor/lib/libspeechparser_vendor.so
 vendor/lib/libvow_ap_test_aa.so
 vendor/lib/libvow_ap_test_dd.so
@@ -113,7 +113,7 @@ vendor/lib64/libnvram_sec.so
 vendor/lib64/libnxp_extamp_intf.so
 vendor/lib64/liboplus_audio_config.so
 vendor/lib64/librt_extamp_intf.so
-vendor/lib64/libspeech_enh_lib.so
+vendor/lib64/libspeech_enh_lib.so;FIX_SONAME
 vendor/lib64/libspeechparser_vendor.so
 vendor/lib64/libvow_ap_test_aa.so
 vendor/lib64/libvow_ap_test_dd.so
@@ -956,7 +956,7 @@ odm/lib/libFaceBeautyPre.so
 odm/lib/libFaceDistortionCorrection.so
 odm/lib/libFaceWhiten.so
 odm/lib/libFilterWrapper.so
-odm/lib/libOPLUS_SCPortrait.so
+odm/lib/libOPLUS_SCPortrait.so;FIX_SONAME
 odm/lib/libPolarrRender.so
 odm/lib/libPreviewDecisionOld.so
 odm/lib/libRbsFlow.so
@@ -970,8 +970,8 @@ odm/lib/libYTCommon.so
 odm/lib/lib_rectify.so
 odm/lib/libaiseg.so
 odm/lib/libalCFR.so
-odm/lib/libanc_np-loader.so
-odm/lib/libancbase_rt_bokeh.so
+odm/lib/libanc_np-loader.so;FIX_SONAME
+odm/lib/libancbase_rt_bokeh.so;FIX_SONAME
 odm/lib/libancbase_rt_retain.so
 odm/lib/libancbase_segment.so
 odm/lib/libapsexif.so
@@ -983,8 +983,8 @@ odm/lib/libarcsoft_hdr_denoise_api.so
 odm/lib/libarcsoft_high_dynamic_range.so
 odm/lib/libarcsoft_lensstaindetection.so
 odm/lib/libarcsoft_low_light_hdr.so
-odm/lib/libarcsoft_low_light_hdr_for_neon.so
-odm/lib/libarcsoft_portrait_super_night_raw.so
+odm/lib/libarcsoft_low_light_hdr_for_neon.so;FIX_SONAME
+odm/lib/libarcsoft_portrait_super_night_raw.so;FIX_SONAME
 odm/lib/libarcsoft_psn_mtk_apu.so
 odm/lib/libarcsoft_scbokeh_video.so
 odm/lib/libarcsoft_smart_denoise.so
@@ -1045,7 +1045,7 @@ odm/lib64/libFaceBeautyPre.so
 odm/lib64/libFaceDistortionCorrection.so
 odm/lib64/libFaceWhiten.so
 odm/lib64/libFilterWrapper.so
-odm/lib64/libOPLUS_SCPortrait.so
+odm/lib64/libOPLUS_SCPortrait.so;FIX_SONAME
 odm/lib64/libPolarrRender.so
 odm/lib64/libPreviewDecisionOld.so
 odm/lib64/libRbsFlow.so
@@ -1053,7 +1053,7 @@ odm/lib64/libRedeyeReduce.so
 odm/lib64/libSonyIMX471RmscLibrary.so
 odm/lib64/libSuperTextWrapper.so
 odm/lib64/libVDBayerHDR.so
-odm/lib64/libVDBlurless.so;MODULE_SUFFIX=_odm
+odm/lib64/libVDBlurless.so;MODULE_SUFFIX=_odm;FIX_SONAME
 odm/lib64/libVDDualCameraBlurlessAPI.so
 odm/lib64/libVDExternal.so
 odm/lib64/libVDPostureDetection.so
@@ -1066,8 +1066,8 @@ odm/lib64/lib_rectify.so
 odm/lib64/libaisd.so
 odm/lib64/libaiseg.so
 odm/lib64/libalCFR.so
-odm/lib64/libanc_np-loader.so
-odm/lib64/libancbase_rt_bokeh.so
+odm/lib64/libanc_np-loader.so;FIX_SONAME
+odm/lib64/libancbase_rt_bokeh.so;FIX_SONAME
 odm/lib64/libancbase_rt_retain.so
 odm/lib64/libancbase_segment.so
 odm/lib64/libapsexif.so
@@ -1089,8 +1089,8 @@ odm/lib64/libarcsoft_high_dynamic_range.so
 odm/lib64/libarcsoft_high_dynamic_range_couple.so
 odm/lib64/libarcsoft_lensstaindetection.so
 odm/lib64/libarcsoft_low_light_hdr.so
-odm/lib64/libarcsoft_low_light_hdr_for_neon.so
-odm/lib64/libarcsoft_portrait_super_night_raw.so
+odm/lib64/libarcsoft_low_light_hdr_for_neon.so;FIX_SONAME
+odm/lib64/libarcsoft_portrait_super_night_raw.so;FIX_SONAME
 odm/lib64/libarcsoft_portraitsupernight.so
 odm/lib64/libarcsoft_preview_antibanding.so
 odm/lib64/libarcsoft_psn_mtk_apu.so
@@ -1317,7 +1317,7 @@ vendor/lib/libmtkcam_sysutils.so
 vendor/lib/libmtkcam_tuning_utils.so
 vendor/lib/libmtkcam_ulog.so
 vendor/lib/libmtkisp_metadata.so
-vendor/lib/libnir_neon_driver_ndk.mtk.vndk.so
+vendor/lib/libnir_neon_driver_ndk.mtk.vndk.so;FIX_SONAME
 vendor/lib/libocam_common.so
 vendor/lib/liboplus.aishutter.so
 vendor/lib/liboplus_mtkcam_lightsensorprovider.so
@@ -1560,7 +1560,7 @@ vendor/lib64/libmtkcam_tuning_utils.so
 vendor/lib64/libmtkcam_ulog.so
 vendor/lib64/libmtkisp_metadata.so
 vendor/lib64/libmtkperf_client_vendor.so
-vendor/lib64/libnir_neon_driver_ndk.mtk.vndk.so
+vendor/lib64/libnir_neon_driver_ndk.mtk.vndk.so;FIX_SONAME
 vendor/lib64/libocam_common.so
 vendor/lib64/liboplus.aishutter.so
 vendor/lib64/liboplus_mtkcam_lightsensorprovider.so
