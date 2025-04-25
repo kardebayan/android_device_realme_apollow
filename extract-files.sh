@@ -198,6 +198,12 @@ function blob_fixup() {
         vendor/lib64/libmnl.so)
             grep -q "libcutils.so" "${2}" || "${PATCHELF}" --add-needed "libcutils.so" "${2}"
             ;;
+        odm/bin/hw/vendor.oplus.hardware.charger@1.0-service|\
+        vendor/bin/hw/android.hardware.neuralnetworks@1.3-service-mtk-neuron|\
+        vendor/lib*/libnvram.so|\
+        vendor/lib*/libsysenv.so)
+            grep -q "libbase_shim.so" "${2}" || "${PATCHELF}" --add-needed "libbase_shim.so" "${2}"
+            ;;
         vendor/bin/mnld|\
         vendor/lib*/libaalservice.so|\
         vendor/lib*/libcam.utils.sensorprovider.so|\
