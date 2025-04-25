@@ -135,6 +135,8 @@ blob_fixups: blob_fixups_user_type = {
         .add_needed('liblog.so'),
     'vendor/lib64/libmnl.so': blob_fixup()
         .add_needed('libcutils.so'),
+    ('odm/bin/hw/vendor.oplus.hardware.charger@1.0-service', 'vendor/bin/hw/android.hardware.neuralnetworks@1.3-service-mtk-neuron', 'vendor/lib/libnvram.so', 'vendor/lib64/libnvram.so', 'vendor/lib/libsysenv.so', 'vendor/lib64/libsysenv.so'): blob_fixup()
+        .add_needed('libbase_shim.so'),
     ('vendor/bin/mnld', 'vendor/lib/libaalservice.so', 'vendor/lib64/libaalservice.so', 'vendor/lib/libcam.utils.sensorprovider.so', 'vendor/lib64/libcam.utils.sensorprovider.so', 'vendor/lib/liboplus_mtkcam_lightsensorprovider.so', 'vendor/lib64/liboplus_mtkcam_lightsensorprovider.so'): blob_fixup()
         .replace_needed('libsensorndkbridge.so', 'android.hardware.sensors@1.0-convert-shared.so'),
     'system/lib64/libsource.so': blob_fixup()
