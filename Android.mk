@@ -31,6 +31,9 @@ $(call add-vendor-symlink,mt6833/libaiselector.so,lib/libaiselector.so)
 $(call add-vendor-symlink,mt6833/libdpframework.so,lib/libdpframework.so)
 $(call add-vendor-symlink,mt6833/libpq_prot.so,lib/libpq_prot.so)
 
+# Media
+$(call add-vendor-symlink,android.hardware.media.c2@1.2-mediatek-64b,bin/hw/android.hardware.media.c2@1.2-mediatek)
+
 # VNDK
 ifeq ($(TARGET_DEVICE),apollow)
 LOCAL_PATH := prebuilts/vndk
