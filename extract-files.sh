@@ -65,6 +65,15 @@ function blob_fixup() {
         vendor/lib64/libcdsprpc.so)
             "${PATCHELF}" --replace-needed "libstdc++.so" "libstdc++_vendor.so" "${2}"
             ;;
+        odm/lib*/libAncHumBokeh.so|\
+        odm/lib*/libAncHumBokehPost.so|\
+        odm/lib*/libAncHumVideoBase.so|\
+        odm/lib*/libAncHumVideoBasePost.so)
+            "${PATCHELF_0_17_2}" --clear-symbol-version "AHardwareBuffer_allocate" "${2}"
+            "${PATCHELF_0_17_2}" --clear-symbol-version "AHardwareBuffer_lock" "${2}"
+            "${PATCHELF_0_17_2}" --clear-symbol-version "AHardwareBuffer_release" "${2}"
+            "${PATCHELF_0_17_2}" --clear-symbol-version "AHardwareBuffer_unlock" "${2}"
+            ;;
         odm/etc/init/vendor.oplus.hardware.cryptoeng@1.0-service_FDE.rc)
             sed -i '/^\s*mkdir \/data\/vendor_de 0770 system system$/d' "${2}"
             ;;
