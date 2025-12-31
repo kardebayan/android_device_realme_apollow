@@ -48,6 +48,11 @@ lib_fixups: lib_fixups_user_type = {
 blob_fixups: blob_fixups_user_type = {
     ('odm/lib/libCOppLceTonemapAPI.so', 'odm/lib/libYTCommon.so', 'odm/lib64/libCOppLceTonemapAPI.so', 'odm/lib64/libYTCommon.so', 'odm/lib64/libcdsprpc.so', 'vendor/lib64/libcdsprpc.so'): blob_fixup()
         .replace_needed('libstdc++.so', 'libstdc++_vendor.so'),
+    ('odm/lib/libAncHumBokeh.so', 'odm/lib64/libAncHumBokeh.so', 'odm/lib/libAncHumBokehPost.so', 'odm/lib64/libAncHumBokehPost.so', 'odm/lib/libAncHumVideoBase.so', 'odm/lib64/libAncHumVideoBase.so', 'odm/lib/libAncHumVideoBasePost.so', 'odm/lib64/libAncHumVideoBasePost.so'): blob_fixup()
+        .clear_symbol_version('AHardwareBuffer_allocate')
+        .clear_symbol_version('AHardwareBuffer_lock')
+        .clear_symbol_version('AHardwareBuffer_release')
+        .clear_symbol_version('AHardwareBuffer_unlock'),
     'odm/etc/init/vendor.oplus.hardware.cryptoeng@1.0-service_FDE.rc': blob_fixup()
         .regex_replace(r'(?m)^[ \t]*mkdir /data/vendor_de 0770 system system\n', ''),
     'odm/bin/hw/vendor.oplus.hardware.biometrics.face@1.0-service': blob_fixup()
