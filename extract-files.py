@@ -145,6 +145,18 @@ blob_fixups: blob_fixups_user_type = {
         .add_needed('libui_shim.so'),
     'system/lib64/libimsma.so': blob_fixup()
         .replace_needed('libsink.so', 'libsink-mtk.so'),
+    (
+        'vendor/bin/dconfig',
+        'vendor/lib/hw/audio.primary.mt6833.so',
+        'vendor/lib/hw/vendor.mediatek.hardware.pq@2.15-impl.so',
+        'vendor/lib/libpowerhal.so',
+        'vendor/lib/librt_extamp_intf.so',
+        'vendor/lib64/hw/audio.primary.mt6833.so',
+        'vendor/lib64/hw/vendor.mediatek.hardware.pq@2.15-impl.so',
+        'vendor/lib64/libpowerhal.so',
+        'vendor/lib64/librt_extamp_intf.so',
+    ): blob_fixup()
+        .replace_needed('libtinyxml2.so', 'libtinyxml2-v34.so'),
 }  # fmt: skip
 
 module = ExtractUtilsModule(
