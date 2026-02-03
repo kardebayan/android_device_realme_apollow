@@ -2869,10 +2869,8 @@ odm/lib64/vendor.oplus.hardware.stability.oplus_project@1.0.so
 odm/lib64/vendor.oplus.hardware.subsys-V1-ndk_platform.so
 odm/lib64/vendor.oplus.hardware.transmessage@1.0.so
 vendor/bin/dtc_vendor
-vendor/etc/cgroups.json
 vendor/etc/init/hw/multi_init.rc
 vendor/etc/partition_permission.sh
-vendor/etc/task_profiles.json
 vendor/lib/libdynamiclog.so
 vendor/lib64/libdynamiclog.so
 
