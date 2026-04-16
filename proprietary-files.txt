@@ -2552,6 +2552,7 @@ vendor/priv-app/GpuGameDriver.mt6833/GpuGameDriver.mt6833.apk;PRESIGNED
 
 # Media
 odm/etc/Multimedia_Daemon_List.xml
+system/lib64/libstagefright_bufferqueue_helper.so:vendor/lib64/libstagefright_bufferqueue_helper-v33.so;FIX_SONAME
 vendor/bin/hw/android.hardware.media.c2@1.2-mediatek
 vendor/bin/hw/android.hardware.media.c2@1.2-mediatek-64b
 vendor/bin/hw/vendor.mediatek.hardware.mmagent@1.1-service
@@ -2585,15 +2586,21 @@ vendor/lib/libMtkOmxGsmDec.so
 vendor/lib/libMtkOmxMp3Dec.so
 vendor/lib/libNoFpsActor.so
 vendor/lib/libadpcmdec_mtk.so
+vendor/lib/libcodec2_hidl@1.0.so:vendor/lib/libcodec2_hidl@1.0-v31.so;FIX_SONAME
+vendor/lib/libcodec2_hidl@1.1.so:vendor/lib/libcodec2_hidl@1.1-v31.so;FIX_SONAME
+vendor/lib/libcodec2_hidl@1.2.so:vendor/lib/libcodec2_hidl@1.2-v31.so;FIX_SONAME
+vendor/lib/libcodec2_hidl_plugin.so:vendor/lib/libcodec2_hidl_plugin-v31.so;FIX_SONAME
 vendor/lib/libcodec2_mtk_c2store.so
 vendor/lib/libcodec2_mtk_vdec.so
 vendor/lib/libcodec2_mtk_venc.so
+vendor/lib/libcodec2_soft_common.so:vendor/lib/libcodec2_soft_common-v31.so;FIX_SONAME
 vendor/lib/libcodec2_soft_mtk_alacdec.so
 vendor/lib/libcodec2_soft_mtk_apedec.so
 vendor/lib/libcodec2_soft_mtk_imaadpcmdec.so
 vendor/lib/libcodec2_soft_mtk_mp3dec.so
 vendor/lib/libcodec2_soft_mtk_msadpcmdec.so
 vendor/lib/libcodec2_soft_mtk_wmadec.so
+vendor/lib/libcodec2_vndk.so:vendor/lib/libcodec2_vndk-v31.so;FIX_SONAME
 vendor/lib/libcodec2_vpp_qt_plugin.so
 vendor/lib/libcodec2_vpp_rs_plugin.so
 vendor/lib/libformatter.so
@@ -2610,6 +2617,7 @@ vendor/lib/libmp4enc_sa.ca7.so
 vendor/lib/libmp4enc_xa.ca7.so
 vendor/lib/libmtkperf_client_vendor.so
 vendor/lib/libpowerhalwrap_vendor.so
+vendor/lib/libsfplugin_ccodec_utils.so:vendor/lib/libsfplugin_ccodec_utils-v31.so;FIX_SONAME
 vendor/lib/libstagefrighthw.so
 vendor/lib/libthha.so
 vendor/lib/libvcodec_oal.so
@@ -2625,15 +2633,21 @@ vendor/lib64/libFrameRecord.so
 vendor/lib64/libMtkOmxCore.so
 vendor/lib64/libNoFpsActor.so
 vendor/lib64/libadpcmdec_mtk.so
+vendor/lib64/libcodec2_hidl@1.0.so:vendor/lib64/libcodec2_hidl@1.0-v31.so;FIX_SONAME
+vendor/lib64/libcodec2_hidl@1.1.so:vendor/lib64/libcodec2_hidl@1.1-v31.so;FIX_SONAME
+vendor/lib64/libcodec2_hidl@1.2.so:vendor/lib64/libcodec2_hidl@1.2-v31.so;FIX_SONAME
+vendor/lib64/libcodec2_hidl_plugin.so:vendor/lib64/libcodec2_hidl_plugin-v31.so;FIX_SONAME
 vendor/lib64/libcodec2_mtk_c2store.so
 vendor/lib64/libcodec2_mtk_vdec.so
 vendor/lib64/libcodec2_mtk_venc.so
+vendor/lib64/libcodec2_soft_common.so:vendor/lib64/libcodec2_soft_common-v31.so;FIX_SONAME
 vendor/lib64/libcodec2_soft_mtk_alacdec.so
 vendor/lib64/libcodec2_soft_mtk_apedec.so
 vendor/lib64/libcodec2_soft_mtk_imaadpcmdec.so
 vendor/lib64/libcodec2_soft_mtk_mp3dec.so
 vendor/lib64/libcodec2_soft_mtk_msadpcmdec.so
 vendor/lib64/libcodec2_soft_mtk_wmadec.so
+vendor/lib64/libcodec2_vndk.so:vendor/lib64/libcodec2_vndk-v31.so;FIX_SONAME
 vendor/lib64/libcodec2_vpp_qt_plugin.so
 vendor/lib64/libcodec2_vpp_rs_plugin.so
 vendor/lib64/libformatter.so
@@ -2641,6 +2655,7 @@ vendor/lib64/libgz_gp_client.so
 vendor/lib64/libhevce_sb.ca7.android.so
 vendor/lib64/libmmagent.so
 vendor/lib64/libmp3dec_mtk.so
+vendor/lib64/libsfplugin_ccodec_utils.so:vendor/lib64/libsfplugin_ccodec_utils-v31.so;FIX_SONAME
 vendor/lib64/libstagefrighthw.so
 vendor/lib64/libthha.so
 vendor/lib64/libvcodec_oal.so
