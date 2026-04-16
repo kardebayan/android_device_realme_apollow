@@ -55,6 +55,55 @@ fi
 
 function blob_fixup() {
     case "${1}" in
+        vendor/bin/hw/android.hardware.media.c2@1.2-mediatek|vendor/bin/hw/android.hardware.media.c2@1.2-mediatek-64b)
+            "${PATCHELF}" --replace-needed "libcodec2_hidl@1.0.so" "libcodec2_hidl@1.0-v31.so" "${2}"
+            "${PATCHELF}" --replace-needed "libcodec2_hidl@1.1.so" "libcodec2_hidl@1.1-v31.so" "${2}"
+            "${PATCHELF}" --replace-needed "libcodec2_hidl@1.2.so" "libcodec2_hidl@1.2-v31.so" "${2}"
+            "${PATCHELF}" --replace-needed "libcodec2_vndk.so" "libcodec2_vndk-v31.so" "${2}"
+            ;;
+        vendor/lib/libcodec2_hidl@1.0-v31.so|vendor/lib64/libcodec2_hidl@1.0-v31.so)
+            "${PATCHELF}" --set-soname "libcodec2_hidl@1.0-v31.so" "${2}"
+            "${PATCHELF}" --replace-needed "libcodec2_hidl_plugin.so" "libcodec2_hidl_plugin-v31.so" "${2}"
+            "${PATCHELF}" --replace-needed "libcodec2_vndk.so" "libcodec2_vndk-v31.so" "${2}"
+            ;;
+        vendor/lib/libcodec2_hidl@1.1-v31.so|vendor/lib64/libcodec2_hidl@1.1-v31.so)
+            "${PATCHELF}" --set-soname "libcodec2_hidl@1.1-v31.so" "${2}"
+            "${PATCHELF}" --replace-needed "libcodec2_hidl@1.0.so" "libcodec2_hidl@1.0-v31.so" "${2}"
+            "${PATCHELF}" --replace-needed "libcodec2_hidl_plugin.so" "libcodec2_hidl_plugin-v31.so" "${2}"
+            "${PATCHELF}" --replace-needed "libcodec2_vndk.so" "libcodec2_vndk-v31.so" "${2}"
+            ;;
+        vendor/lib/libcodec2_hidl@1.2-v31.so|vendor/lib64/libcodec2_hidl@1.2-v31.so)
+            "${PATCHELF}" --set-soname "libcodec2_hidl@1.2-v31.so" "${2}"
+            "${PATCHELF}" --replace-needed "libcodec2_hidl@1.0.so" "libcodec2_hidl@1.0-v31.so" "${2}"
+            "${PATCHELF}" --replace-needed "libcodec2_hidl@1.1.so" "libcodec2_hidl@1.1-v31.so" "${2}"
+            "${PATCHELF}" --replace-needed "libcodec2_hidl_plugin.so" "libcodec2_hidl_plugin-v31.so" "${2}"
+            "${PATCHELF}" --replace-needed "libcodec2_vndk.so" "libcodec2_vndk-v31.so" "${2}"
+            ;;
+        vendor/lib/libcodec2_hidl_plugin-v31.so|vendor/lib64/libcodec2_hidl_plugin-v31.so)
+            "${PATCHELF}" --set-soname "libcodec2_hidl_plugin-v31.so" "${2}"
+            "${PATCHELF}" --replace-needed "libcodec2_vndk.so" "libcodec2_vndk-v31.so" "${2}"
+            ;;
+        vendor/lib/libcodec2_mtk_c2store.so|vendor/lib/libcodec2_mtk_vdec.so|vendor/lib/libcodec2_mtk_venc.so|vendor/lib/libcodec2_vpp_qt_plugin.so|vendor/lib/libcodec2_vpp_rs_plugin.so|vendor/lib64/libcodec2_mtk_c2store.so|vendor/lib64/libcodec2_mtk_vdec.so|vendor/lib64/libcodec2_mtk_venc.so|vendor/lib64/libcodec2_vpp_qt_plugin.so|vendor/lib64/libcodec2_vpp_rs_plugin.so)
+            "${PATCHELF}" --replace-needed "libcodec2_soft_common.so" "libcodec2_soft_common-v31.so" "${2}"
+            "${PATCHELF}" --replace-needed "libcodec2_vndk.so" "libcodec2_vndk-v31.so" "${2}"
+            "${PATCHELF}" --replace-needed "libsfplugin_ccodec_utils.so" "libsfplugin_ccodec_utils-v31.so" "${2}"
+            ;;
+        vendor/lib/libcodec2_soft_mtk_alacdec.so|vendor/lib/libcodec2_soft_mtk_apedec.so|vendor/lib/libcodec2_soft_mtk_imaadpcmdec.so|vendor/lib/libcodec2_soft_mtk_mp3dec.so|vendor/lib/libcodec2_soft_mtk_msadpcmdec.so|vendor/lib/libcodec2_soft_mtk_wmadec.so|vendor/lib64/libcodec2_soft_mtk_alacdec.so|vendor/lib64/libcodec2_soft_mtk_apedec.so|vendor/lib64/libcodec2_soft_mtk_imaadpcmdec.so|vendor/lib64/libcodec2_soft_mtk_mp3dec.so|vendor/lib64/libcodec2_soft_mtk_msadpcmdec.so|vendor/lib64/libcodec2_soft_mtk_wmadec.so)
+            "${PATCHELF}" --replace-needed "libcodec2_soft_common.so" "libcodec2_soft_common-v31.so" "${2}"
+            "${PATCHELF}" --replace-needed "libcodec2_vndk.so" "libcodec2_vndk-v31.so" "${2}"
+            ;;
+        vendor/lib/libcodec2_soft_common-v31.so|vendor/lib64/libcodec2_soft_common-v31.so)
+            "${PATCHELF}" --set-soname "libcodec2_soft_common-v31.so" "${2}"
+            "${PATCHELF}" --replace-needed "libcodec2_vndk.so" "libcodec2_vndk-v31.so" "${2}"
+            "${PATCHELF}" --replace-needed "libsfplugin_ccodec_utils.so" "libsfplugin_ccodec_utils-v31.so" "${2}"
+            ;;
+        vendor/lib/libcodec2_vndk-v31.so|vendor/lib64/libcodec2_vndk-v31.so)
+            "${PATCHELF}" --set-soname "libcodec2_vndk-v31.so" "${2}"
+            ;;
+        vendor/lib/libsfplugin_ccodec_utils-v31.so|vendor/lib64/libsfplugin_ccodec_utils-v31.so)
+            "${PATCHELF}" --set-soname "libsfplugin_ccodec_utils-v31.so" "${2}"
+            "${PATCHELF}" --replace-needed "libcodec2_vndk.so" "libcodec2_vndk-v31.so" "${2}"
+            ;;
     esac
 }
 
