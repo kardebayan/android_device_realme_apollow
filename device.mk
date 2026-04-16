@@ -100,10 +100,7 @@ PRODUCT_PACKAGES += \
     android.hardware.media.omx@1.0-service \
     libavservices_minijail.vendor \
     libavservices_minijail_vendor \
-    libcodec2_hidl@1.2.vendor \
-    libcodec2_soft_common.vendor \
-    libcodec2_vndk.vendor \
-    libsfplugin_ccodec_utils.vendor \
+    libstagefright_bufferpool@2.0.1.vendor \
     libstagefright_softomx.vendor
 
 PRODUCT_PACKAGES += \
