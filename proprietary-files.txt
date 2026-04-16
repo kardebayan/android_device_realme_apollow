@@ -1113,7 +1113,6 @@ vendor/lib64/libwpfa.so
 system/bin/vtservice
 system/etc/init/init.vtservice.rc
 system/etc/sysconfig/com.mediatek.ims.config.xml
-system/framework/mediatek-common.jar
 system/framework/mediatek-ims-base.jar
 system/lib64/libcomutils.so
 system/lib64/libimsma.so
