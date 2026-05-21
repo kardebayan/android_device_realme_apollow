@@ -155,6 +155,10 @@ PRODUCT_SOONG_NAMESPACES += \
 
 # TEE
 PRODUCT_PACKAGES += \
+    android.hardware.gatekeeper@1.0-impl \
+    android.hardware.gatekeeper@1.0-service
+
+PRODUCT_PACKAGES += \
     android.hardware.hardware_keystore.km41.xml
 
 # USB
