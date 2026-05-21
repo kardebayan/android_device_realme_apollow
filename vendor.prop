@@ -70,6 +70,9 @@ ro.vendor.mtk_ovl_bringup=0
 ro.vendor.mtk_sec_video_path_support=1
 ro.vendor.mtk_svp_on_mtee_support=1
 
+# Gatekeeper
+ro.hardware.gatekeeper=trustonic
+
 # Graphics
 ro.hardware.egl=meow
 ro.hardware.hwcomposer=mtk_common
