@@ -131,6 +131,11 @@ PRODUCT_COPY_FILES += \
 
 # TEE
 PRODUCT_PACKAGES += \
+    android.hardware.gatekeeper@1.0-impl \
+    android.hardware.gatekeeper@1.0-service \
+    android.hardware.gatekeeper@1.0.vendor
+
+PRODUCT_PACKAGES += \
     android.hardware.hardware_keystore.km41.xml
 
 PRODUCT_COPY_FILES += \
