@@ -24,6 +24,12 @@ $(call add-vendor-symlink,mt6833/libaiselector.so,lib64/libaiselector.so)
 $(call add-vendor-symlink,mt6833/libdpframework.so,lib64/libdpframework.so)
 $(call add-vendor-symlink,mt6833/libpq_prot.so,lib64/libpq_prot.so)
 
+# Gatekeeper
+$(call add-vendor-symlink,libMcGatekeeper.so,lib/hw/gatekeeper.trustonic.so)
+$(call add-vendor-symlink,libSoftGatekeeper.so,lib/hw/gatekeeper.default.so)
+$(call add-vendor-symlink,libMcGatekeeper.so,lib64/hw/gatekeeper.trustonic.so)
+$(call add-vendor-symlink,libSoftGatekeeper.so,lib64/hw/gatekeeper.default.so)
+
 # Graphics
 $(call add-vendor-symlink,/vendor/lib/egl/libGLES_mali.so,lib/hw/vulkan.mt6833.so)
 $(call add-vendor-symlink,/vendor/lib64/egl/libGLES_mali.so,lib64/hw/vulkan.mt6833.so)
