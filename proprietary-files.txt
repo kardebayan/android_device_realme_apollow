@@ -3341,6 +3341,7 @@ vendor/etc/security/cacerts/dbff3a01.0
 vendor/etc/security/cacerts/f459871d.0
 vendor/etc/vintf/manifest/manifest_soter.xml
 vendor/lib/hw/kmsetkey.trustonic.so
+vendor/lib/hw/libMcGatekeeper.so
 vendor/lib/hw/libSoftGatekeeper.so
 vendor/lib/hw/vendor.mediatek.hardware.keymaster_attestation@1.1-impl.so
 vendor/lib/libSoterProvision.so
@@ -3348,6 +3349,7 @@ vendor/lib/soter_attk_provision.so
 vendor/lib/vendor.mediatek.hardware.keymaster_attestation@1.0.so
 vendor/lib/vendor.mediatek.hardware.keymaster_attestation@1.1.so
 vendor/lib64/hw/kmsetkey.trustonic.so
+vendor/lib64/hw/libMcGatekeeper.so
 vendor/lib64/hw/libSoftGatekeeper.so
 vendor/lib64/hw/vendor.mediatek.hardware.keymaster_attestation@1.1-impl.so
 vendor/lib64/libMcTeeSoter.so
