@@ -120,6 +120,9 @@ PRODUCT_PACKAGES += \
 PRODUCT_COPY_FILES += \
     $(DEVICE_PATH)/configs/permissions/privapp-permissions-com.mediatek.ims.xml:$(TARGET_COPY_OUT_SYSTEM)/etc/permissions/privapp-permissions-com.mediatek.ims.xml
 
+# ION
+$(call soong_config_set_bool,libion,legacy_impl,true)
+
 # Init
 PRODUCT_PACKAGES += \
     chipinfo \
