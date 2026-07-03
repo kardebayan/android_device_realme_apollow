@@ -115,6 +115,9 @@ ro.vendor.mtk_tee_gp_support=1
 ro.vendor.mtk_trustonic_tee_support=1
 ro.vendor.mtk_widevine_drm_l1_support=1
 
+# FRP
+ro.frp.pst=/dev/block/by-name/frp
+
 # Gatekeeper
 ro.hardware.gatekeeper=trustonic
 
