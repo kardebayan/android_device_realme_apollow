@@ -103,6 +103,7 @@ PRODUCT_PACKAGES += \
 
 # Init
 PRODUCT_PACKAGES += \
+    chipinfo \
     fstab.mt6833 \
     init.connectivity.rc \
     init.connectivity.common.rc \
