@@ -67,6 +67,11 @@ PRODUCT_PACKAGES += \
     android.hardware.renderscript@1.0-impl \
     dmabuf_dump.vendor
 
+# Health
+PRODUCT_PACKAGES += \
+    android.hardware.health-service.mediatek \
+    android.hardware.health-service.mediatek-recovery
+
 # Init
 PRODUCT_PACKAGES += \
     fstab.mt6833 \
