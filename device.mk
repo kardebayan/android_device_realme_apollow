@@ -118,9 +118,6 @@ PRODUCT_PACKAGES += \
 $(call inherit-product, hardware/lineage/compat/frameworks/compat.mk)
 $(call inherit-product, hardware/mediatek/frameworks/mediatek-frameworks.mk)
 
-PRODUCT_PACKAGES += \
-    TelephonyOverlayApollow
-
 PRODUCT_COPY_FILES += \
     $(DEVICE_PATH)/configs/permissions/privapp-permissions-com.mediatek.ims.xml:$(TARGET_COPY_OUT_SYSTEM)/etc/permissions/privapp-permissions-com.mediatek.ims.xml
 
@@ -159,12 +156,17 @@ PRODUCT_PACKAGES += \
     NrMode
 
 # Overlays
+$(call inherit-product, hardware/mediatek/overlay/mssi.mk)
+
 PRODUCT_PACKAGES += \
     CarrierConfigOverlayApollow \
     FrameworkOverlayApollow \
     SettingsOverlayApollow \
     SettingsProviderOverlayApollow \
     SystemUIOverlayApollow
+
+# Platform
+TARGET_BOARD_PLATFORM := mt6833
 
 # Power
 PRODUCT_PACKAGES += \
@@ -194,6 +196,9 @@ PRODUCT_COPY_FILES += \
     frameworks/native/data/etc/android.hardware.telephony.gsm.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.telephony.gsm.xml \
     frameworks/native/data/etc/android.hardware.telephony.ims.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.telephony.ims.xml \
     frameworks/native/data/etc/android.software.ipsec_tunnels.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.software.ipsec_tunnels.xml
+
+# RIL
+ENABLE_VENDOR_RIL_SERVICE := true
 
 # Sensors
 PRODUCT_PACKAGES += \
@@ -270,7 +275,6 @@ PRODUCT_PACKAGES += \
     wlan_assistant \
     wpa_supplicant \
     wpa_supplicant.conf \
-    TetheringOverlayApollow \
     WifiOverlayApollow
 
 PRODUCT_COPY_FILES += \
