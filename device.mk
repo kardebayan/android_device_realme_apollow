@@ -153,6 +153,7 @@ PRODUCT_PACKAGES += \
 
 # Overlays
 PRODUCT_PACKAGES += \
+    CarrierConfigOverlayApollow \
     FrameworkOverlayApollow \
     SettingsOverlayApollow \
     SystemUIOverlayApollow
