@@ -99,6 +99,7 @@ function blob_fixup() {
         vendor/lib64/libcodec2_mtk_vdec.so|vendor/lib64/libcodec2_mtk_venc.so)
             "${PATCHELF}" --replace-needed "libcodec2_soft_common.so" "libcodec2_soft_common-v31.so" "${2}"
             "${PATCHELF}" --replace-needed "libcodec2_vndk.so" "libcodec2_vndk-v31.so" "${2}"
+            "${PATCHELF}" --replace-needed "libformatter.so" "libformatter_mtk.so" "${2}"
             "${PATCHELF}" --replace-needed "libsfplugin_ccodec_utils.so" "libsfplugin_ccodec_utils-v31.so" "${2}"
             ;;
         vendor/lib64/libcodec2_soft_mtk_alacdec.so|vendor/lib64/libcodec2_soft_mtk_apedec.so|vendor/lib64/libcodec2_soft_mtk_imaadpcmdec.so|vendor/lib64/libcodec2_soft_mtk_mp3dec.so|vendor/lib64/libcodec2_soft_mtk_msadpcmdec.so|vendor/lib64/libcodec2_soft_mtk_wmadec.so)
@@ -112,6 +113,9 @@ function blob_fixup() {
             ;;
         vendor/lib64/libcodec2_vndk-v31.so)
             "${PATCHELF}" --set-soname "libcodec2_vndk-v31.so" "${2}"
+            ;;
+        vendor/lib64/libformatter_mtk.so)
+            "${PATCHELF}" --set-soname "libformatter_mtk.so" "${2}"
             ;;
         vendor/lib64/libsfplugin_ccodec_utils-v31.so)
             "${PATCHELF}" --set-soname "libsfplugin_ccodec_utils-v31.so" "${2}"
