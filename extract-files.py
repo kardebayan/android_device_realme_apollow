@@ -117,12 +117,12 @@ blob_fixups: blob_fixups_user_type = {
         .add_needed('libprocessgroup_shim.so'),
     ('vendor/lib64/libaalservice.so', 'vendor/lib64/libcam.utils.sensorprovider.so', 'vendor/lib64/liboplus_mtkcam_lightsensorprovider.so'): blob_fixup()
         .replace_needed('libsensorndkbridge.so', 'android.hardware.sensors@1.0-convert-shared.so'),
-    'system/lib64/libsource.so': blob_fixup()
-        .add_needed('libui_shim.so'),
-    'system/lib64/libimsma.so': blob_fixup()
+    'system_ext/lib64/libimsma.so': blob_fixup()
         .replace_needed('libsink.so', 'libsink-mtk.so'),
-    'system/lib64/libsink-mtk.so': blob_fixup()
+    'system_ext/lib64/libsink-mtk.so': blob_fixup()
         .add_needed('libaudioclient_shim.so'),
+    'system_ext/priv-app/ImsService/ImsService.apk': blob_fixup()
+        .apktool_patch('blob-patches'),
     (
         'vendor/lib/hw/audio.primary.mt6833.so',
         'vendor/lib64/hw/vendor.mediatek.hardware.pq@2.15-impl.so',
