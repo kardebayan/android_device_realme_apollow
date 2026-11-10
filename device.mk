@@ -216,6 +216,7 @@ PRODUCT_SOONG_NAMESPACES += \
     hardware/lineage/interfaces/power-libperfmgr \
     hardware/mediatek \
     hardware/mediatek/libmtkperf_client \
+    hardware/mediatek/wlan/wifi_hal \
     hardware/oplus
 
 # TEE
@@ -256,14 +257,12 @@ PRODUCT_PACKAGES += \
     android.hardware.vibrator-service.mediatek
 
 # WiFi
-$(call soong_config_set_bool,mediatek_wifi_hal,use_pre_u_qpr2_struct,true)
-
 PRODUCT_PACKAGES += \
     android.hardware.wifi-service \
     hostapd \
-    libwifi-hal-wrapper \
     wlan_assistant \
     wpa_supplicant \
+    wpa_supplicant.conf \
     TetheringOverlayApollow \
     WifiOverlayApollow
 
