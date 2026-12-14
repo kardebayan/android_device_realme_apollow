@@ -45,6 +45,10 @@ persist.vendor.bt.iotinfo.report.enable=true
 persist.vendor.service.bt.iot.enablelogging=true
 persist.vendor.service.bt.iotinfo.report.enable=true
 
+# Connectivity
+ro.oplus.wifi.11be_disabled=1
+ro.product.oplus.wlan.ko=/vendor/lib/modules/qca_cld3_wlan.ko
+
 # Display
 debug.display.cabc.reset=1
 persist.oplus.display.gamecustomfps=1

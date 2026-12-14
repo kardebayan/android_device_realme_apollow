@@ -2791,6 +2791,10 @@ vendor/lib64/libhwm-oplus.so
 vendor/lib64/libksensor.so
 vendor/lib64/libsensor_custom.so
 
+# Tetheroffload
+vendor/bin/hw/tetheroffloadservice
+vendor/etc/init/tetheroffloadservice.rc
+
 # Trusted Execution Environment (TEE)
 odm/bin/hw/vendor.oplus.hardware.cryptoeng@1.0-service
 odm/bin/hw/vendor.oplus.hardware.fido.fidoca@1.0-service
@@ -2884,3 +2888,34 @@ vendor/lib64/vendor.qti.hardware.soter@1.0.so
 vendor/lib64/vendor.trustonic.tee.tui@1.0.so
 vendor/lib64/vendor.trustonic.tee@1.0.so
 vendor/lib64/vendor.trustonic.tee@1.1.so
+
+# WiFi
+odm/bin/hw/vendor.oplus.hardware.wifi@1.1-service
+odm/bin/init.vendor.wifi.autochmod.sh
+odm/bin/iwpriv_vendor
+odm/etc/init/vendor.oplus.hardware.wifi@1.1-service-mtk.rc
+odm/etc/ueventd.wifi.rc
+odm/etc/vendor_wifi_rus_config.xml
+odm/etc/vintf/manifest/oplus_wifi_service_device.xml
+odm/lib/vendor.oplus.hardware.wifi@1.1.so
+odm/lib64/vendor.oplus.hardware.wifi@1.1.so
+vendor/bin/hw/android.hardware.wifi@1.0-service-lazy:vendor/bin/hw/android.hardware.wifi@1.0-service-lazy-mediatek
+vendor/etc/init/android.hardware.wifi@1.0-service-lazy.rc:vendor/etc/init/android.hardware.wifi@1.0-service-lazy-mediatek.rc
+vendor/etc/vintf/manifest/android.hardware.wifi@1.0-service.xml:vendor/etc/vintf/manifest/android.hardware.wifi@1.0-service-mediatek.xml
+vendor/etc/wifi/p2p_supplicant_overlay.conf
+vendor/etc/wifi/wpa_supplicant.conf
+vendor/etc/wifi/wpa_supplicant_overlay.conf
+vendor/lib/meta_wifi_data.so
+vendor/lib64/libwifi-hal.so:vendor/lib64/libwifi-hal-mtk.so;FIX_SONAME
+vendor/lib64/meta_wifi_data.so
+vendor/lib64/vendor.oplus.hardware.wifi.supplicant-V1-ndk_platform.so
+
+# WiFi (firmware)
+odm/etc/wifi/txpowerctrl.cfg
+odm/etc/wifi/wifi.cfg
+odm/etc/wifi/wifi_active_channel.cfg
+odm/etc/wifi/wifi_passive_channel.cfg
+vendor/firmware/WIFI_RAM_CODE_soc2_2_1_1.bin
+vendor/firmware/WIFI_RAM_CODE_soc2_2_1a_1.bin
+vendor/firmware/soc2_2_ram_wifi_1_1_hdr.bin
+vendor/firmware/soc2_2_ram_wifi_1a_1_hdr.bin
