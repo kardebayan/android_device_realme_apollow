@@ -1,0 +1,16 @@
+# Trustonic TA (FPC)
+allow hal_fingerprint_default mobicore_user_device:chr_file rw_file_perms;
+allow hal_fingerprint_default mobicore:unix_stream_socket connectto;
+
+# uinput-fpc
+allow hal_fingerprint_default uhid_device:chr_file rw_file_perms;
+
+# Sensor id and FPC driver controls
+allow hal_fingerprint_default proc_fp_id:file r_file_perms;
+allow hal_fingerprint_default sysfs_fpc:dir r_dir_perms;
+allow hal_fingerprint_default sysfs_fpc:file rw_file_perms;
+
+allow hal_fingerprint_default fingerprint_vendor_data_file:dir create_dir_perms;
+allow hal_fingerprint_default fingerprint_vendor_data_file:file create_file_perms;
+
+set_prop(hal_fingerprint_default, vendor_fingerprint_prop)
