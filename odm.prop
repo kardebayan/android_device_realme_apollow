@@ -11,3 +11,6 @@ ro.oplus.system.camera.name=com.oplus.camera
 
 # Display
 ro.oplus.screenhole.border=16
+
+# Radio
+ro.boot.product.hardware.sku=dsds
