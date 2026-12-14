@@ -57,6 +57,14 @@ fi
 
 function blob_fixup() {
     case "${1}" in
+        odm/lib/libCOppLceTonemapAPI.so|\
+        odm/lib/libYTCommon.so|\
+        odm/lib64/libCOppLceTonemapAPI.so|\
+        odm/lib64/libYTCommon.so|\
+        odm/lib64/libcdsprpc.so|\
+        vendor/lib64/libcdsprpc.so)
+            "${PATCHELF}" --replace-needed "libstdc++.so" "libstdc++_vendor.so" "${2}"
+            ;;
     esac
 }
 
