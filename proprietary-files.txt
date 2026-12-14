@@ -2401,6 +2401,9 @@ odm/lib64/ov64b_mipi_raw_apollof_tuning.so
 odm/lib64/s5k3p9sp_mipi_raw_apollof_tuning.so
 odm/lib64/s5kgm1st_mipi_raw_apollof_tuning.so
 
+# Charger (firmware)
+odm/firmware/fastchg/216A0/charging_thermal_config_default.txt
+
 # Connectivity
 odm/etc/init/init.vendor.oplus.connectivity.rc
 vendor/etc/init/hw/factory_init.connectivity.common.rc
@@ -2461,6 +2464,19 @@ odm/firmware/tp/21625/FW_NF_NT36672C_TIANMA_FAE.bin
 odm/firmware/tp/21625/FW_NF_NT36672C_TIANMA_TEST.bin
 odm/firmware/tp/21625/LIMIT_NF_ILI7807S_TIANMA.img
 odm/firmware/tp/21625/LIMIT_NF_NT36672C_TIANMA.img
+
+# Fuelgauge
+odm/bin/hw/vendor.oplus.hardware.charger@1.0-service
+odm/etc/init/vendor.oplus.hardware.charger@1.0-service.rc
+odm/etc/vintf/manifest/manifest_oplus_charger.xml
+odm/firmware/fastchg/210A0/charging_thermal_config_default.txt
+odm/lib/vendor.oplus.hardware.charger@1.0.so
+odm/lib64/vendor.oplus.hardware.charger@1.0.so
+vendor/bin/fuelgauged
+vendor/bin/fuelgauged_nvram
+vendor/etc/init/fuelgauged_init.rc
+vendor/etc/init/fuelgauged_nvram_init.rc
+vendor/lib/libfgauge_gm30.so
 
 # GNSS
 vendor/bin/hw/android.hardware.gnss-service.mediatek
