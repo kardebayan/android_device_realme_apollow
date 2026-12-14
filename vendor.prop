@@ -100,6 +100,12 @@ ro.vendor.mtk_sec_video_path_support=1
 ro.vendor.mtk_svp_on_mtee_support=1
 ro.vendor.pref_scale_enable_cfg=1
 
+# DRM
+drm.service.enabled=true
+ro.vendor.mtk_tee_gp_support=1
+ro.vendor.mtk_trustonic_tee_support=1
+ro.vendor.mtk_widevine_drm_l1_support=1
+
 # Gatekeeper
 ro.hardware.gatekeeper=trustonic
 
