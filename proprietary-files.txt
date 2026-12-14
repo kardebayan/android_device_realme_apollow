@@ -2552,3 +2552,23 @@ vendor/lib64/vendor.mediatek.hardware.pq@2.7.so
 vendor/lib64/vendor.mediatek.hardware.pq@2.8.so
 vendor/lib64/vendor.mediatek.hardware.pq@2.9.so
 vendor/priv-app/GpuGameDriver.mt6833/GpuGameDriver.mt6833.apk;PRESIGNED
+
+# Sensors
+odm/bin/hw/vendor.oplus.hardware.oplusSensor@1.0-service
+odm/etc/init/vendor.oplus.hardware.oplusSensor@1.0-service.rc
+odm/etc/sensor/sensor_config.json
+odm/etc/vintf/manifest/manifest_oplusSensor.xml
+odm/lib/vendor.oplus.hardware.oplusSensor@1.0.so
+odm/lib64/oplus.sensors.ssc.so
+odm/lib64/vendor.oplus.hardware.oplusSensor@1.0.so
+vendor/bin/hw/android.hardware.sensors@2.0-service.multihal-mediatek
+vendor/etc/init/android.hardware.sensors@2.0-service.multihal-mediatek.rc
+vendor/etc/sensors/hals.conf
+vendor/lib64/hw/android.hardware.sensors@2.X-subhal-mediatek.so
+vendor/lib64/hw/sensors.mt6833.so
+vendor/lib64/libSensorSave.so
+vendor/lib64/libhfmanager.so
+vendor/lib64/libhfmanagerwrapper.so
+vendor/lib64/libhwm-oplus.so
+vendor/lib64/libksensor.so
+vendor/lib64/libsensor_custom.so
