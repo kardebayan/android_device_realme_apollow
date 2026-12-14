@@ -7,6 +7,46 @@ ro.vendor.mtk_audio_tuning_tool_ver=V2.2
 ro.vendor.mtk_besloudness_support=1
 ro.vendor.mtk_hifiaudio_support=1
 
+# Camera
+camera.disable_zsl_mode=1
+persist.vendor.camera3.pipeline.bufnum.base.imgo=4
+persist.vendor.camera3.pipeline.bufnum.base.lcso=4
+persist.vendor.camera3.pipeline.bufnum.base.rrzo=4
+persist.vendor.camera3.pipeline.bufnum.base.rsso=5
+persist.vendor.camera3.pipeline.bufnum.min.high_ram.fdyuv=8
+persist.vendor.camera3.pipeline.bufnum.min.high_ram.imgo=7
+persist.vendor.camera3.pipeline.bufnum.min.high_ram.lcso=7
+persist.vendor.camera3.pipeline.bufnum.min.high_ram.rrzo=7
+persist.vendor.camera3.pipeline.bufnum.min.high_ram.rsso=7
+persist.vendor.camera3.pipeline.bufnum.min.low_ram.fdyuv=8
+persist.vendor.camera3.pipeline.bufnum.min.low_ram.imgo=6
+persist.vendor.camera3.pipeline.bufnum.min.low_ram.lcso=6
+persist.vendor.camera3.pipeline.bufnum.min.low_ram.rrzo=6
+persist.vendor.camera3.pipeline.bufnum.min.low_ram.rsso=6
+ro.mtk_cam_dualzoom_support=1
+ro.mtk_cam_stereo_camera_support=1
+ro.vendor.camera.aishutter.support=1
+ro.vendor.camera.directfdyuv.support=1
+ro.vendor.camera.isp.support.colorspace=0
+ro.vendor.camera3.zsl.default=270
+ro.vendor.jpeg_decode_sw_opt=1
+ro.vendor.mtk_cam_security_support=1
+ro.vendor.mtk_camera_app_version=3
+ro.vendor.mtk_nn_support=1
+ro.vendor.mtk_slow_motion_support=1
+ro.vendor.mtk_zsdhdr_support=1
+ro.vendor.oplus.camera.backCamSize=64MP+2MP+2MP
+ro.vendor.oplus.camera.frontCamSize=16MP
+ro.vendor.oplus.camera.isHasselbladCamera=0
+ro.vendor.oplus.camera.isSupportExplorer=0
+ro.vendor.smvr.p2batch.fhd=4
+ro.vendor.smvr.p2batch.hd=8
+ro.vendor.smvr.p2batch.vga=16
+vendor.camera.mdp.cz.enable=1
+vendor.camera.mdp.dre.enable=1
+vendor.camera.mdp.hfg.enable=1
+vendor.mtk.camera.app.fd.video=1
+
 # Connectivity
 persist.vendor.connsys.chipid=-1
 persist.vendor.connsys.coredump.mode=2

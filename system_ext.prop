@@ -12,3 +12,9 @@ persist.sys.oplus.bt.cache_hcilog_mode=1
 persist.sys.oplus.bt.cache_hcilog_target_devices=76,2050,24064,3,32000,32048,32049+688,801,*
 persist.sys.oplus.bt.cache_hcilog_upload_threshold=20
 persist.sys.oplus.bt.log_off_bt=true
+
+# Camera
+ro.oplus.camera.speechassist=true
+ro.oplus.camera.video.beauty.switch=oplus.switch.video.beauty
+ro.oplus.camera.video_beauty.prefix=oplus.video.beauty.
+ro.oplus.system.camera.flashlight=com.oplus.motor.flashlight
