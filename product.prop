@@ -1,3 +1,6 @@
 # Bluetooth
 persist.bluetooth.disableabsvol=false
 persist.bluetooth.disableinbandringing=false
+
+# Display
+persist.sys.sf.color_saturation=1.0
