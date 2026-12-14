@@ -531,6 +531,15 @@ vendor/lib64/vendor.mediatek.hardware.camera.security@1.0.so
 # Camera firmware
 vendor/firmware/lib3a.ccu
 
+# Charger
+odm/bin/hw/vendor.oplus.hardware.charger@1.0-service
+odm/etc/init/vendor.oplus.hardware.charger@1.0-service.rc
+odm/etc/vintf/manifest/manifest_oplus_charger.xml
+odm/lib64/vendor.oplus.hardware.charger@1.0.so
+
+# Charger firmware
+odm/firmware/fastchg/216A0/charging_thermal_config_default.txt
+
 # Connectivity
 vendor/bin/wmt_launcher
 vendor/bin/wmt_loader
