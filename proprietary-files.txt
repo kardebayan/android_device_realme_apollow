@@ -908,3 +908,48 @@ vendor/etc/voicecommand/training/ubmfile/keyword07/hhha/supplement/b
 vendor/etc/voicecommand/training/ubmfile/keyword07/keyphrase.xml
 vendor/res/sound/ringtone.wav
 vendor/res/sound/testpattern1.wav
+
+# Bluetooth
+vendor/bin/hw/android.hardware.bluetooth@1.1-service-mediatek
+vendor/etc/init/android.hardware.bluetooth@1.1-service-mediatek.rc
+vendor/lib/hw/android.hardware.bluetooth@1.1-impl-mediatek.so
+vendor/lib/libbluetooth_hw_test.so
+vendor/lib/libbluetooth_mtk.so
+vendor/lib64/hw/android.hardware.bluetooth@1.1-impl-mediatek.so
+vendor/lib64/libbluetooth_hw_test.so
+vendor/lib64/libbluetooth_mtk.so
+vendor/lib64/libbt-vendor.so;MODULE=libbt-vendor-mtk
+
+# Bluetooth (firmware)
+vendor/firmware/BT_FW.cfg
+vendor/firmware/soc2_2_ram_bt_1_1_hdr.bin
+vendor/firmware/soc2_2_ram_bt_1a_1_hdr.bin
+
+# Connectivity
+odm/etc/init/init.vendor.oplus.connectivity.rc
+vendor/etc/init/hw/factory_init.connectivity.common.rc
+vendor/etc/init/hw/factory_init.connectivity.rc
+vendor/etc/init/hw/meta_init.connectivity.common.rc
+vendor/etc/init/hw/meta_init.connectivity.rc
+vendor/firmware/WMT_SOC.cfg
+vendor/firmware/fm_cust.cfg
+vendor/firmware/mt6631_fm_v1_coeff.bin
+vendor/firmware/mt6631_fm_v1_patch.bin
+vendor/firmware/mt6635_fm_v1_coeff.bin
+vendor/firmware/mt6635_fm_v1_patch.bin
+vendor/firmware/remoteproc_scp
+vendor/firmware/soc2_2_ram_mcu_1_1_hdr.bin
+vendor/firmware/soc2_2_ram_mcu_1a_1_hdr.bin
+
+# Connectivity (daemons)
+vendor/bin/stp_dump3
+vendor/bin/wlan_assistant
+vendor/bin/wmt_launcher
+vendor/bin/wmt_loader
+vendor/etc/init/init.bt_drv.rc
+vendor/etc/init/init.connfem.rc
+vendor/etc/init/init.fmradio_drv.rc
+vendor/etc/init/init.gps_drv.rc
+vendor/etc/init/init.wlan_drv.rc
+vendor/etc/init/init.wmt_drv.rc
+vendor/etc/init/wlan_assistant.rc
