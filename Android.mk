@@ -30,3 +30,7 @@ $(call add-vendor-symlink,/vendor/lib64/egl/libGLES_mali.so,lib64/hw/vulkan.mt68
 $(call add-vendor-symlink,mt6833/libaiselector.so,lib/libaiselector.so)
 $(call add-vendor-symlink,mt6833/libdpframework.so,lib/libdpframework.so)
 $(call add-vendor-symlink,mt6833/libpq_prot.so,lib/libpq_prot.so)
+
+# Trusted Execution Environment (TEE)
+$(call add-vendor-symlink,kmsetkey.trustonic.so,lib/hw/kmsetkey.default.so)
+$(call add-vendor-symlink,kmsetkey.trustonic.so,lib64/hw/kmsetkey.default.so)
