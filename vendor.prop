@@ -105,6 +105,13 @@ ro.hardware.vulkan=mali
 ro.opengles.version=196610
 ro.vendor.composer_version=2.3
 
+# Media
+media.c2.dmabuf.padding=3072
+ro.vendor.mtk_config_max_dram_size=0x800000000
+ro.vendor.mtk_video_hevc_enc_support=1
+vendor.media.heif.highThreshold=20
+vendor.mtk.vdec.waitkeyframeforplay=15
+
 # PQ
 ro.vendor.mml.mtk_mml_support=0
 ro.vendor.mtk_aal_support=1
