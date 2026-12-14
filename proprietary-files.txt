@@ -3000,6 +3000,9 @@ vendor/lib64/vendor.mediatek.hardware.bluetooth.audio@2.1.so
 vendor/lib64/vendor.mediatek.hardware.bluetooth.audio@2.2.so
 vendor/lib64/vendor.mediatek.hardware.netdagent@1.0.so
 
+# Public libraries
+vendor/etc/public.libraries.txt
+
 # Radio
 odm/etc/ecc_list.xml
 odm/lib/vendor.oplus.hardware.appradio@1.0.so
