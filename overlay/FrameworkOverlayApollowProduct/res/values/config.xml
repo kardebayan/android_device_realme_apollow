@@ -108,6 +108,15 @@
         <item>NR_SA_MMWAVE:2097152,6291456,16777216,512000,2097152,8388608</item>
     </string-array>
 
+    <!-- IMS -->
+    <bool name="config_allow_ussd_over_ims">true</bool>
+    <bool name="config_carrier_volte_available">true</bool>
+    <bool name="config_carrier_volte_tty_supported">true</bool>
+    <bool name="config_carrier_wfc_ims_available">true</bool>
+    <bool name="config_device_volte_available">true</bool>
+    <bool name="config_device_vt_available">true</bool>
+    <bool name="config_device_wfc_ims_available">true</bool>
+
     <!-- Users -->
     <bool name="config_enableMultiUserUI">true</bool>
     <integer name="config_multiuserMaximumUsers">4</integer>
