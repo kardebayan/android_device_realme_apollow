@@ -27,3 +27,7 @@ debug.sf.predict_hwc_composition_strategy=0
 
 # Log tags
 persist.log.tag.BufferQueueProducer=I
+
+# Media
+debug.stagefright.c2inputsurface=-1
+media.stagefright.thumbnail.prefer_hw_codecs=true
