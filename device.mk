@@ -177,10 +177,26 @@ PRODUCT_PACKAGES += \
 PRODUCT_COPY_FILES += \
     $(call find-copy-subdir-files,*,system/ca-certificates/files,$(TARGET_COPY_OUT_VENDOR)/etc/security/cacerts)
 
+# Tetheroffload
+PRODUCT_PACKAGES += \
+    android.hardware.tetheroffload.config@1.0.vendor \
+    android.hardware.tetheroffload.control@1.1.vendor
+
 # VNDK
 PRODUCT_PACKAGES += \
     libutils-v32 \
     libcrypto-v32
+
+# WiFi
+PRODUCT_PACKAGES += \
+    android.hardware.wifi@1.5.vendor \
+    libkeystore-wifi-hidl \
+    TetheringOverlayApollow \
+    WifiOverlayApollow
+
+PRODUCT_COPY_FILES += \
+    frameworks/native/data/etc/android.hardware.wifi.passpoint.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.wifi.passpoint.xml \
+    frameworks/native/data/etc/android.hardware.wifi.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.wifi.xml
 
 # Soong namespaces
 PRODUCT_SOONG_NAMESPACES += \

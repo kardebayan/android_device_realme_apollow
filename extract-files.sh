@@ -68,6 +68,15 @@ function blob_fixup() {
         vendor/bin/mtk_agpsd)
             "${PATCHELF}" --replace-needed "libcrypto.so" "libcrypto-v32.so" "${2}"
             ;;
+        vendor/bin/hw/android.hardware.wifi@1.0-service-lazy-mediatek)
+            "${PATCHELF}" --replace-needed "libwifi-hal.so" "libwifi-hal-mtk.so" "${2}"
+            ;;
+        vendor/etc/init/android.hardware.wifi@1.0-service-lazy-mediatek.rc)
+            sed -i 's|/vendor/bin/hw/android.hardware.wifi@1.0-service-lazy$|/vendor/bin/hw/android.hardware.wifi@1.0-service-lazy-mediatek|' "${2}"
+            ;;
+        vendor/lib64/libwifi-hal-mtk.so)
+            "${PATCHELF}" --set-soname "libwifi-hal-mtk.so" "${2}"
+            ;;
         vendor/lib*/hw/vendor.mediatek.hardware.pq@2.15-impl.so)
             "${PATCHELF}" --replace-needed "libutils.so" "libutils-v32.so" "${2}"
             ;;
