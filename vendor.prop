@@ -427,3 +427,6 @@ ro.vendor.mtk.sensor.support=yes
 # TEE
 ro.hardware.kmsetkey=trustonic
 ro.mtk_key_manager_support=1
+
+# USB
+vendor.usb.controller=musb-hdrc

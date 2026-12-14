@@ -90,7 +90,6 @@ PRODUCT_PACKAGES += \
     init_connectivity.rc \
     init.modem.rc \
     init.mt6833.rc \
-    init.mt6833.usb.rc \
     init.project.rc \
     init.recovery.mt6833.rc \
     init.sensor_2_0.rc \
@@ -145,6 +144,16 @@ PRODUCT_SOONG_NAMESPACES += \
 # TEE
 PRODUCT_PACKAGES += \
     android.hardware.hardware_keystore.km41.xml
+
+# USB
+PRODUCT_PACKAGES += \
+    android.hardware.usb-service.mediatek \
+    android.hardware.usb.gadget-service.mediatek \
+    init.mt6833.usb.rc
+
+PRODUCT_COPY_FILES += \
+    frameworks/native/data/etc/android.hardware.usb.accessory.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.usb.accessory.xml \
+    frameworks/native/data/etc/android.hardware.usb.host.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.usb.host.xml
 
 # WiFi
 $(call soong_config_set_bool,mediatek_wifi_hal,use_pre_u_qpr2_struct,true)
