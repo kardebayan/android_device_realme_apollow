@@ -1,0 +1,15 @@
+# Audio
+persist.odm.dirac.acs.controller=afm
+persist.odm.dirac.acs.ignore_error=1
+persist.odm.dirac.acs.startAtBoot=3
+persist.odm.dirac.afm.mode=global
+persist.sys.oplus.audio.support.audioblocking=0
+ro.odm.dirac.acs.storeSettings=1
+ro.odm.dirac.config=184
+ro.odm.dirac.max_active.headset=5
+ro.odm.dirac.max_active.powersound=3
+ro.odm.dirac.poolsize=3
+ro.oplus.audio.effect.type=dirac
+ro.oplus.audio.realme.dualheadphone=true
+ro.oplus.audio.support.audioscence.v1=1
+ro.oplus.audio.support.audiosinglemic=1

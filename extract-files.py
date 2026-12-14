@@ -13,6 +13,10 @@ from extract_utils.main import (
     ExtractUtilsModule,
 )
 
+namespace_imports = [
+    'hardware/mediatek',
+]
+
 blob_fixups: blob_fixups_user_type = {
 }  # fmt: skip
 
@@ -20,6 +24,7 @@ module = ExtractUtilsModule(
     'apollow',
     'realme',
     blob_fixups=blob_fixups,
+    namespace_imports=namespace_imports,
 )
 
 if __name__ == '__main__':
