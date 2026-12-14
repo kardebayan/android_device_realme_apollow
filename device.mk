@@ -111,5 +111,9 @@ PRODUCT_SOONG_NAMESPACES += \
     $(DEVICE_PATH) \
     hardware/mediatek
 
+# TEE
+PRODUCT_PACKAGES += \
+    android.hardware.hardware_keystore.km41.xml
+
 # Inherit the proprietary files
 $(call inherit-product, vendor/realme/apollow/apollow-vendor.mk)
