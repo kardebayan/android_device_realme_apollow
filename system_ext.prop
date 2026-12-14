@@ -18,3 +18,10 @@ ro.oplus.camera.speechassist=true
 ro.oplus.camera.video.beauty.switch=oplus.switch.video.beauty
 ro.oplus.camera.video_beauty.prefix=oplus.video.beauty.
 ro.oplus.system.camera.flashlight=com.oplus.motor.flashlight
+
+# Radio
+persist.sys.log.radio=20|10
+persist.vendor.radio.poweron_opt=1
+ro.com.android.dataroaming=false
+ro.config.notification_sim2=notification_002.ogg
+ro.config.ringtone_sim2=ringtone_000.ogg
