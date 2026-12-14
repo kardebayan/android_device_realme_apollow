@@ -74,6 +74,17 @@ PRODUCT_COPY_FILES += \
     frameworks/native/data/etc/android.hardware.camera.full.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.camera.full.xml \
     frameworks/native/data/etc/android.hardware.camera.raw.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.camera.raw.xml
 
+# DRM
+PRODUCT_PACKAGES += \
+    android.hardware.cas@1.2-service-lazy \
+    android.hardware.drm@1.4-service-lazy.clearkey \
+    android.hardware.drm@1.4.vendor \
+    libclearkeycasplugin \
+    libdrmclearkeyplugin \
+    libmockdrmcryptoplugin \
+    libprotobuf-cpp-full.vendor \
+    libprotobuf-cpp-lite.vendor
+
 # Dynamic Partitions
 PRODUCT_USE_DYNAMIC_PARTITIONS := true
 

@@ -2465,6 +2465,29 @@ odm/firmware/tp/21625/FW_NF_NT36672C_TIANMA_TEST.bin
 odm/firmware/tp/21625/LIMIT_NF_ILI7807S_TIANMA.img
 odm/firmware/tp/21625/LIMIT_NF_NT36672C_TIANMA.img
 
+# DRM
+odm/lib/liboemcrypto.so
+odm/lib64/liboemcrypto.so
+vendor/bin/hw/android.hardware.drm@1.4-service-lazy.widevine
+vendor/etc/init/android.hardware.drm@1.4-service-lazy.widevine.rc
+vendor/etc/vintf/manifest/manifest_android.hardware.drm@1.4-service.widevine.xml
+vendor/lib/AVCSecureVdecCA.so
+vendor/lib/HEVCSecureVdecCA.so
+vendor/lib/VP9SecureVdecCA.so
+vendor/lib/libTEECommon.so
+vendor/lib/libtlcWidevineModularDrm.so
+vendor/lib/liburee_meta_drmkeyinstall.so
+vendor/lib/libwvhidl.so
+vendor/lib/mediadrm/libwvdrmengine.so
+vendor/lib64/AVCSecureVdecCA.so
+vendor/lib64/HEVCSecureVdecCA.so
+vendor/lib64/VP9SecureVdecCA.so
+vendor/lib64/libTEECommon.so
+vendor/lib64/libtlcWidevineModularDrm.so
+vendor/lib64/liburee_meta_drmkeyinstall.so
+vendor/lib64/libwvhidl.so
+vendor/lib64/mediadrm/libwvdrmengine.so
+
 # Fuelgauge
 odm/bin/hw/vendor.oplus.hardware.charger@1.0-service
 odm/etc/init/vendor.oplus.hardware.charger@1.0-service.rc
