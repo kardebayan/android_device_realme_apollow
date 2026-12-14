@@ -1,0 +1,3 @@
+# Bluetooth
+persist.bluetooth.disableabsvol=false
+persist.bluetooth.disableinbandringing=false

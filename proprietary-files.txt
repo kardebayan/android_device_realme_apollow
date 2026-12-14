@@ -142,3 +142,23 @@ vendor/etc/audio_param/CRSVol_ParamUnitDesc.xml
 
 # Audio (Test path)
 odm/etc/audio/test_path/mixer_paths.xml
+
+# Bluetooth
+vendor/etc/init/init.bt_drv.rc
+vendor/firmware/BT_FW.cfg
+vendor/lib/libbluetooth_mtk_pure.so
+vendor/lib64/libbluetooth_mtk.so
+vendor/lib64/libbt-vendor.so;MODULE=libbt-vendor-mtk
+
+# Connectivity
+vendor/bin/wmt_launcher
+vendor/bin/wmt_loader
+vendor/etc/init/init.connfem.rc
+vendor/etc/init/init.wmt_drv.rc
+vendor/firmware/WMT_SOC.cfg
+
+# Connectivity firmware
+vendor/firmware/soc2_2_ram_bt_1_1_hdr.bin
+vendor/firmware/soc2_2_ram_bt_1a_1_hdr.bin
+vendor/firmware/soc2_2_ram_mcu_1_1_hdr.bin
+vendor/firmware/soc2_2_ram_mcu_1a_1_hdr.bin
