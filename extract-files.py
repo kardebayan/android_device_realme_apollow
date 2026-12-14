@@ -18,6 +18,8 @@ namespace_imports = [
 ]
 
 blob_fixups: blob_fixups_user_type = {
+    ('odm/lib/libCOppLceTonemapAPI.so', 'odm/lib/libYTCommon.so', 'odm/lib64/libCOppLceTonemapAPI.so', 'odm/lib64/libYTCommon.so', 'odm/lib64/libcdsprpc.so', 'vendor/lib64/libcdsprpc.so'): blob_fixup()
+        .replace_needed('libstdc++.so', 'libstdc++_vendor.so'),
 }  # fmt: skip
 
 module = ExtractUtilsModule(

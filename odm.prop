@@ -1,2 +1,10 @@
 # Audio
 odm.dirac.path=/odm/etc/dirac
+
+# Camera
+ro.camera.hfr.enable=1
+ro.camera.notify_nfc=1
+ro.camera.portrait.blur.level.enable=1
+ro.camera.temperature.limit=440
+ro.camera.videoeis.enable=1
+ro.oplus.system.camera.name=com.oplus.camera
