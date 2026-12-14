@@ -1,0 +1,8 @@
+# Audio
+persist.vendor.connsys.fm_chipid=mt6631_6635
+ro.vendor.mediatek.platform=MT6833
+ro.vendor.mtk_audio_alac_support=1
+ro.vendor.mtk_audio_ape_support=1
+ro.vendor.mtk_audio_tuning_tool_ver=V2.2
+ro.vendor.mtk_besloudness_support=1
+ro.vendor.mtk_hifiaudio_support=1
