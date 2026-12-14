@@ -172,4 +172,12 @@
             <instance>mtk_mtklogger2mnld</instance>
         </interface>
     </hal>
+    <hal format="hidl" optional="true">
+        <name>vendor.oplus.hardware.wifi</name>
+        <version>1.1</version>
+        <interface>
+            <name>IOplusWifiService</name>
+            <instance>default</instance>
+        </interface>
+    </hal>
 </compatibility-matrix>
