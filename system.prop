@@ -21,3 +21,11 @@ bluetooth.profile.sap.server.enabled=false
 
 # Camera
 ro.camera.sound.forced=0
+
+# Display
+debug.sf.enable_transaction_tracing=false
+debug.sf.predict_hwc_composition_strategy=0
+
+# Log tags
+persist.log.tag.BufferQueueDump=I
+persist.log.tag.BufferQueueProducer=I
