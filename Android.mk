@@ -17,3 +17,9 @@ endif
 # Audio
 $(call add-vendor-symlink,mt6833/libmtk_drvb.so,lib/libmtk_drvb.so)
 $(call add-vendor-symlink,mt6833/libmtk_drvb.so,lib64/libmtk_drvb.so)
+
+# Camera
+$(call add-vendor-symlink,mt6833/libnir_neon_driver.so,lib/libnir_neon_driver.so)
+$(call add-vendor-symlink,mt6833/libaiselector.so,lib64/libaiselector.so)
+$(call add-vendor-symlink,mt6833/libdpframework.so,lib64/libdpframework.so)
+$(call add-vendor-symlink,mt6833/libpq_prot.so,lib64/libpq_prot.so)
