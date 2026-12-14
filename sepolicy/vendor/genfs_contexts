@@ -1,0 +1,3 @@
+# Fingerprint
+genfscon proc /fp_id                         u:object_r:proc_fp_id:s0
+genfscon sysfs /devices/platform/fpc_interrupt u:object_r:sysfs_fpc:s0
