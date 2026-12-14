@@ -152,6 +152,10 @@ PRODUCT_PACKAGES += \
     android.hardware.usb.gadget-service.mediatek \
     init.mt6833.usb.rc
 
+# Vibrator
+PRODUCT_PACKAGES += \
+    android.hardware.vibrator-service.mediatek
+
 # WiFi
 $(call soong_config_set_bool,mediatek_wifi_hal,use_pre_u_qpr2_struct,true)
 
