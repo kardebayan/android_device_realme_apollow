@@ -228,6 +228,9 @@ media.c2.dmabuf.padding=3072
 ro.vendor.mtk_config_max_dram_size=0x800000000
 vendor.mtk.vdec.waitkeyframeforplay=15
 
+# Neural networks
+ro.vendor.mtk_nn_baseline_support=1
+
 # PQ
 ro.vendor.mml.mtk_mml_support=0
 ro.vendor.mtk_pq_color_mode=1
