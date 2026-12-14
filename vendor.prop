@@ -146,3 +146,7 @@ ro.vendor.pq.mtk_video_transition=1
 
 # Sensors
 ro.vendor.mtk.sensor.support=yes
+
+# TEE
+ro.hardware.kmsetkey=trustonic
+ro.mtk_key_manager_support=1
