@@ -8,6 +8,10 @@ from extract_utils.fixups_blob import (
     blob_fixup,
     blob_fixups_user_type,
 )
+from extract_utils.fixups_lib import (
+    lib_fixups,
+    lib_fixups_user_type,
+)
 from extract_utils.main import (
     ExtractUtils,
     ExtractUtilsModule,
@@ -16,7 +20,20 @@ from extract_utils.main import (
 namespace_imports = [
     'device/realme/apollow',
     'hardware/mediatek',
+    'hardware/oplus',
 ]
+
+
+def lib_fixup_odm_suffix(lib: str, partition: str, *args, **kwargs):
+    return f'{lib}_{partition}' if partition == 'odm' else None
+
+
+lib_fixups: lib_fixups_user_type = {
+    **lib_fixups,
+    (
+        'vendor.oplus.hardware.displaypanelfeature@1.0',
+    ): lib_fixup_odm_suffix,
+}
 
 blob_fixups: blob_fixups_user_type = {
     ('odm/lib/libCOppLceTonemapAPI.so', 'odm/lib/libYTCommon.so', 'odm/lib64/libCOppLceTonemapAPI.so', 'odm/lib64/libYTCommon.so', 'odm/lib64/libcdsprpc.so', 'vendor/lib64/libcdsprpc.so'): blob_fixup()
@@ -98,6 +115,7 @@ module = ExtractUtilsModule(
     'apollow',
     'realme',
     blob_fixups=blob_fixups,
+    lib_fixups=lib_fixups,
     namespace_imports=namespace_imports,
 )
 

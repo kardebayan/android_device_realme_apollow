@@ -2425,8 +2425,8 @@ odm/etc/tm_nt37701_2048_tm_nt37701_32_srgb_eyeprotect_data.xml
 odm/etc/tm_nt37800_2048_tm_nt37701_eyeprotect_data.xml
 odm/etc/tm_nt37800_2048_tm_nt37701_srgb_eyeprotect_data.xml
 odm/etc/vintf/manifest/manifest_oplus_displaypanelfeature.xml
-odm/lib/vendor.oplus.hardware.displaypanelfeature@1.0.so
-odm/lib64/vendor.oplus.hardware.displaypanelfeature@1.0.so
+odm/lib/vendor.oplus.hardware.displaypanelfeature@1.0.so;MODULE_SUFFIX=_odm
+odm/lib64/vendor.oplus.hardware.displaypanelfeature@1.0.so;MODULE_SUFFIX=_odm
 vendor/etc/AbnormalDisplayLog_dynamic.xml
 vendor/etc/VideoLog_dynamic.xml
 vendor/etc/wfd_source_capability.csv
