@@ -29,3 +29,13 @@ debug.sf.predict_hwc_composition_strategy=0
 # Log tags
 persist.log.tag.BufferQueueDump=I
 persist.log.tag.BufferQueueProducer=I
+
+# Media
+debug.stagefright.c2inputsurface=-1
+media.stagefright.thumbnail.prefer_hw_codecs=true
+ro.mtk_perf_fast_start_win=1
+ro.mtk_perf_response_time=1
+ro.mtk_perf_simple_start_win=1
+ro.vendor.mtk_flv_playback_support=1
+ro.vendor.mtk_omacp_support=1
+vendor.mtk_thumbnail_optimization=true
