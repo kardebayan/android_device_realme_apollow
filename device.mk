@@ -77,6 +77,23 @@ PRODUCT_COPY_FILES += \
 # Dynamic Partitions
 PRODUCT_USE_DYNAMIC_PARTITIONS := true
 
+# GNSS
+PRODUCT_PACKAGES += \
+    android.hardware.gnss-V1-ndk.vendor \
+    android.hardware.gnss.measurement_corrections@1.1.vendor \
+    android.hardware.gnss.visibility_control@1.0.vendor \
+    android.hardware.gnss@2.1.vendor
+
+PRODUCT_COPY_FILES += \
+    frameworks/native/data/etc/android.hardware.location.gps.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.location.gps.xml \
+    system/ca-certificates/google/files/111e6273.0:$(TARGET_COPY_OUT_VENDOR)/etc/security/cacerts_supl/111e6273.0 \
+    system/ca-certificates/google/files/399e7759.0:$(TARGET_COPY_OUT_VENDOR)/etc/security/cacerts_supl/399e7759.0 \
+    system/ca-certificates/google/files/3ad48a91.0:$(TARGET_COPY_OUT_VENDOR)/etc/security/cacerts_supl/3ad48a91.0 \
+    system/ca-certificates/google/files/7999be0d.0:$(TARGET_COPY_OUT_VENDOR)/etc/security/cacerts_supl/7999be0d.0 \
+    system/ca-certificates/google/files/c90bc37d.0:$(TARGET_COPY_OUT_VENDOR)/etc/security/cacerts_supl/c90bc37d.0 \
+    system/ca-certificates/google/files/facacbc6.0:$(TARGET_COPY_OUT_VENDOR)/etc/security/cacerts_supl/facacbc6.0 \
+    system/ca-certificates/google/files/facacbc6.0:$(TARGET_COPY_OUT_VENDOR)/etc/security/cacerts_supl/facacbc6.1
+
 # Graphics
 PRODUCT_PACKAGES += \
     android.hardware.graphics.composer@2.3-service \
