@@ -1,0 +1,3 @@
+# Audio
+persist.vendor.connsys.fm_chipid=mt6631_6635
+ro.vendor.mediatek.platform=MT6833
