@@ -50,6 +50,14 @@ vendor.connsys.driver.ready=no
 # Crypto
 ro.crypto.volume.filenames_mode=aes-256-cts
 
+# Dalvik
+dalvik.vm.heapgrowthlimit=384m
+dalvik.vm.heapmaxfree=8m
+dalvik.vm.heapminfree=2m
+dalvik.vm.heapsize=512m
+dalvik.vm.heapstartsize=16m
+dalvik.vm.heaptargetutilization=0.75
+
 # Display
 debug.mediatek.disp_decompress=1
 debug.sf.early.app.duration=20000000
