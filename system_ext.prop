@@ -17,6 +17,9 @@ ro.oplus.camera.video.beauty.switch=oplus.switch.video.beauty
 ro.oplus.camera.video_beauty.prefix=oplus.video.beauty.
 ro.oplus.system.camera.flashlight=com.oplus.motor.flashlight
 
+# Dalvik
+dalvik.vm.ps-min-first-save-ms=3000
+
 # Radio
 persist.sys.log.radio=20|10
 persist.vendor.radio.poweron_opt=1
