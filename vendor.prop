@@ -298,3 +298,6 @@ telephony.lteOnCdmaDevice=1
 
 # TEE
 ro.hardware.kmsetkey=trustonic
+
+# USB
+vendor.usb.controller=musb-hdrc
