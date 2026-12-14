@@ -8,3 +8,6 @@ ro.camera.portrait.blur.level.enable=1
 ro.camera.temperature.limit=440
 ro.camera.videoeis.enable=1
 ro.oplus.system.camera.name=com.oplus.camera
+
+# Display
+ro.oplus.screenhole.border=16
