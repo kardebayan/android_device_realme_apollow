@@ -65,6 +65,9 @@ function blob_fixup() {
         vendor/lib64/libcdsprpc.so)
             "${PATCHELF}" --replace-needed "libstdc++.so" "libstdc++_vendor.so" "${2}"
             ;;
+        odm/etc/init/vendor.oplus.hardware.cryptoeng@1.0-service_FDE.rc)
+            sed -i '/^\s*mkdir \/data\/vendor_de 0770 system system$/d' "${2}"
+            ;;
         vendor/bin/hw/android.hardware.media.c2@1.2-mediatek-64b)
             "${PATCHELF}" --replace-needed "libavservices_minijail_vendor.so" "libavservices_minijail.so" "${2}"
             "${PATCHELF}" --replace-needed "libcodec2_hidl@1.0.so" "libcodec2_hidl@1.0-v31.so" "${2}"
