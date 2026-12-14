@@ -338,6 +338,13 @@ ro.vendor.mtk_video_hevc_enc_support=1
 vendor.media.heif.highThreshold=20
 vendor.mtk.vdec.waitkeyframeforplay=15
 
+# Neural networks
+debug.mtk_tflite.target_nnapi=29
+ro.vendor.mtk_mvpu_security_support=0
+ro.vendor.mtk_nn.option=A,B,E,F,Z
+ro.vendor.mtk_nn_baseline_support=1
+ro.vendor.mtk_nn_quant_preferred=1
+
 # PQ
 ro.vendor.mml.mtk_mml_support=0
 ro.vendor.mtk_aal_support=1

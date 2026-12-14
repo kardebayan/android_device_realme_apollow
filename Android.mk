@@ -34,6 +34,9 @@ $(call add-vendor-symlink,mt6833/libpq_prot.so,lib/libpq_prot.so)
 # Media
 $(call add-vendor-symlink,android.hardware.media.c2@1.2-mediatek-64b,bin/hw/android.hardware.media.c2@1.2-mediatek)
 
+# Neural networks
+$(call add-vendor-symlink,mt6833/libnir_neon_driver.so,lib64/libnir_neon_driver.so)
+
 # Trusted Execution Environment (TEE)
 $(call add-vendor-symlink,kmsetkey.trustonic.so,lib/hw/kmsetkey.default.so)
 $(call add-vendor-symlink,kmsetkey.trustonic.so,lib64/hw/kmsetkey.default.so)
