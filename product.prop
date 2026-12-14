@@ -79,3 +79,22 @@ ro.vendor.display.cabc_debug_level=2
 
 # GNSS
 ro.oplus.mtk_gps_mpe=1
+
+# Radio
+persist.oplus.radio.signal_monitor_new_solution.config=true
+persist.sys.oplus.radio.backoff_sa_cause_weak_signal.config=1,1,2,10,600,60,3,10,4,-110,-20,-5,-97,-10,0,-110,-20,0,10,30,5,0,1,3
+persist.sys.oplus.radio.signal_recovery.config=1,1,1800,30,10,20,30,86400,10,60,120,1,0,0,1,0,0,0
+ro.oplus.radio.auto_nr_mode=1
+ro.oplus.radio.auto_nr_mode_sub=1
+ro.oplus.radio.gsm_oos_interval=45000
+ro.oplus.radio.lte_oos_interval=72000
+ro.oplus.radio.lte_rsrp_thresholds=-126,-118,-110,-97,-44
+ro.oplus.radio.modem_reset_time=20
+ro.oplus.radio.osl=1
+ro.oplus.radio.region_netlock_country=
+ro.oplus.radio.region_netlock_disable=true
+ro.oplus.radio.region_netlock_enable=false
+ro.oplus.radio.vonr_status=0
+ro.product.hw=216A0
+ro.vendor.oplus.modemdump_enable=1
+ro.vendor.oplus.radio.sar_regionmark=IN
