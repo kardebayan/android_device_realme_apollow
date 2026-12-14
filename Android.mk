@@ -23,3 +23,10 @@ $(call add-vendor-symlink,mt6833/libnir_neon_driver.so,lib/libnir_neon_driver.so
 $(call add-vendor-symlink,mt6833/libaiselector.so,lib64/libaiselector.so)
 $(call add-vendor-symlink,mt6833/libdpframework.so,lib64/libdpframework.so)
 $(call add-vendor-symlink,mt6833/libpq_prot.so,lib64/libpq_prot.so)
+
+# Graphics
+$(call add-vendor-symlink,/vendor/lib/egl/libGLES_mali.so,lib/hw/vulkan.mt6833.so)
+$(call add-vendor-symlink,/vendor/lib64/egl/libGLES_mali.so,lib64/hw/vulkan.mt6833.so)
+$(call add-vendor-symlink,mt6833/libaiselector.so,lib/libaiselector.so)
+$(call add-vendor-symlink,mt6833/libdpframework.so,lib/libdpframework.so)
+$(call add-vendor-symlink,mt6833/libpq_prot.so,lib/libpq_prot.so)
