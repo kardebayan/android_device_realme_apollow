@@ -20,6 +20,7 @@ from extract_utils.main import (
 namespace_imports = [
     'device/realme/apollow',
     'hardware/mediatek',
+    'hardware/oplus',
 ]
 
 
@@ -30,6 +31,8 @@ lib_fixups: lib_fixups_user_type = {
 blob_fixups: blob_fixups_user_type = {
     'odm/etc/init/vendor.oplus.hardware.cryptoeng@1.0-service_FDE.rc': blob_fixup()
         .regex_replace(r'(?m)^[ \t]*mkdir /data/vendor_de 0770 system system\n', ''),
+    'odm/etc/init/vendor.oplus.hardware.biometrics.fingerprint@2.1-service.rc': blob_fixup()
+        .regex_replace(r'(?ms)^service oplus_fingerprints_sh.*?^[ \t]*oneshot[^\n]*\n', ''),
     'vendor/bin/hw/android.hardware.media.c2@1.2-mediatek-64b': blob_fixup()
         .replace_needed('libavservices_minijail_vendor.so', 'libavservices_minijail.so')
         .replace_needed('libcodec2_hidl@1.0.so', 'libcodec2_hidl@1.0-v31.so')
