@@ -1,3 +1,6 @@
 # Camera
 ro.camera.notify_nfc=1
 ro.oplus.system.camera.name=com.oplus.camera
+
+# Radio
+ro.boot.product.hardware.sku=dsds

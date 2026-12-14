@@ -4,3 +4,9 @@ persist.bluetooth.disableinbandringing=false
 
 # Display
 persist.sys.sf.color_saturation=1.0
+
+# Radio
+ro.oplus.radio.auto_nr_mode=1
+ro.oplus.radio.auto_nr_mode_sub=1
+ro.product.hw=216A0
+ro.vendor.oplus.radio.sar_regionmark=IN
