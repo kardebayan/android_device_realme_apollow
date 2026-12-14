@@ -159,6 +159,18 @@
         </interface>
     </hal>
     <hal format="hidl" optional="true">
+        <name>vendor.mediatek.hardware.mtkpower</name>
+        <version>1.2</version>
+        <interface>
+            <name>IMtkPerf</name>
+            <instance>default</instance>
+        </interface>
+        <interface>
+            <name>IMtkPower</name>
+            <instance>default</instance>
+        </interface>
+    </hal>
+    <hal format="hidl" optional="true">
         <name>vendor.mediatek.hardware.mtkradioex</name>
         <version>3.0</version>
         <interface>
@@ -338,6 +350,37 @@
         <name>vendor.mediatek.hardware.engineermode</name>
         <interface>
             <name>IEmds</name>
+            <instance>default</instance>
+        </interface>
+    </hal>
+    <hal format="hidl" optional="true">
+        <name>vendor.oplus.hardware.gameopt</name>
+        <version>1.0</version>
+        <interface>
+            <name>IGameOptHalService</name>
+            <instance>default</instance>
+        </interface>
+    </hal>
+    <hal format="hidl" optional="true">
+        <name>vendor.oplus.hardware.olc</name>
+        <version>2.0</version>
+        <interface>
+            <name>IOplusLogCore</name>
+            <instance>default</instance>
+        </interface>
+    </hal>
+    <hal format="aidl" optional="true">
+        <name>vendor.oplus.hardware.ormsHalService</name>
+        <interface>
+            <name>IOrmsAidlHalService</name>
+            <instance>default</instance>
+        </interface>
+    </hal>
+    <hal format="hidl" optional="true">
+        <name>vendor.oplus.hardware.rpmh</name>
+        <version>2.0</version>
+        <interface>
+            <name>IRpmh</name>
             <instance>default</instance>
         </interface>
     </hal>
