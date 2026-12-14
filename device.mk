@@ -133,6 +133,10 @@ PRODUCT_PACKAGES += \
 PRODUCT_COPY_FILES += \
     $(DEVICE_PATH)/init/fstab.mt6833:$(TARGET_COPY_OUT_RAMDISK)/fstab.mt6833
 
+# Lights
+PRODUCT_PACKAGES += \
+    android.hardware.light-V1-ndk.vendor
+
 # Media
 PRODUCT_PACKAGES += \
     android.hardware.media.c2@1.2.vendor \
