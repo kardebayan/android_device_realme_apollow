@@ -22,6 +22,9 @@ ro.oplus.system.camera.flashlight=com.oplus.motor.flashlight
 # Dalvik
 dalvik.vm.ps-min-first-save-ms=3000
 
+# IMS
+persist.radio.hvolte.enable=1
+
 # Radio
 persist.sys.log.radio=20|10
 persist.vendor.radio.poweron_opt=1
