@@ -22,6 +22,14 @@ bluetooth.profile.sap.server.enabled=false
 # Camera
 ro.camera.sound.forced=0
 
+# Connectivity
+mediatek.wlan.ctia=0
+ro.mediatek.wlan.p2p=1
+ro.mediatek.wlan.wsc=1
+wifi.direct.interface=p2p0
+wifi.interface=wlan0
+wifi.tethering.interface=ap0
+
 # Display
 debug.sf.enable_transaction_tracing=false
 debug.sf.predict_hwc_composition_strategy=0

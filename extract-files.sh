@@ -64,6 +64,15 @@ function blob_fixup() {
         vendor/bin/hw/android.hardware.gnss-service.mediatek|vendor/lib64/hw/android.hardware.gnss-impl-mediatek.so)
             "${PATCHELF}" --replace-needed "android.hardware.gnss-V1-ndk_platform.so" "android.hardware.gnss-V1-ndk.so" "${2}"
             ;;
+        vendor/bin/hw/android.hardware.wifi@1.0-service-lazy-mediatek)
+            "${PATCHELF}" --replace-needed "libwifi-hal.so" "libwifi-hal-mtk.so" "${2}"
+            ;;
+        vendor/etc/init/android.hardware.wifi@1.0-service-lazy-mediatek.rc)
+            sed -i 's|/vendor/bin/hw/android.hardware.wifi@1.0-service-lazy$|/vendor/bin/hw/android.hardware.wifi@1.0-service-lazy-mediatek|' "${2}"
+            ;;
+        vendor/lib64/libwifi-hal-mtk.so)
+            "${PATCHELF}" --set-soname "libwifi-hal-mtk.so" "${2}"
+            ;;
         vendor/lib/libcodec2_hidl@1.0-v31.so|vendor/lib64/libcodec2_hidl@1.0-v31.so)
             "${PATCHELF}" --set-soname "libcodec2_hidl@1.0-v31.so" "${2}"
             "${PATCHELF}" --replace-needed "libcodec2_hidl_plugin.so" "libcodec2_hidl_plugin-v31.so" "${2}"
