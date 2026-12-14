@@ -2648,6 +2648,13 @@ vendor/lib64/vendor.mediatek.hardware.pq@2.8.so
 vendor/lib64/vendor.mediatek.hardware.pq@2.9.so
 vendor/priv-app/GpuGameDriver.mt6833/GpuGameDriver.mt6833.apk;PRESIGNED
 
+# Lights
+vendor/bin/hw/android.hardware.lights-service.mediatek
+vendor/etc/init/lights-mtk-default.rc
+vendor/etc/vintf/manifest/lights-mtk-default.xml
+vendor/lib/hw/lights.mt6833.so
+vendor/lib64/hw/lights.mt6833.so
+
 # Media
 odm/etc/Multimedia_Daemon_List.xml
 odm/etc/media_codecs_ffmpeg.xml
