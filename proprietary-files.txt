@@ -539,10 +539,14 @@ vendor/etc/init/init.wmt_drv.rc
 vendor/firmware/WMT_SOC.cfg
 
 # Connectivity firmware
+vendor/firmware/WIFI_RAM_CODE_soc2_2_1_1.bin
+vendor/firmware/WIFI_RAM_CODE_soc2_2_1a_1.bin
 vendor/firmware/soc2_2_ram_bt_1_1_hdr.bin
 vendor/firmware/soc2_2_ram_bt_1a_1_hdr.bin
 vendor/firmware/soc2_2_ram_mcu_1_1_hdr.bin
 vendor/firmware/soc2_2_ram_mcu_1a_1_hdr.bin
+vendor/firmware/soc2_2_ram_wifi_1_1_hdr.bin
+vendor/firmware/soc2_2_ram_wifi_1a_1_hdr.bin
 
 # Display (AAL)
 vendor/lib/libaal_key.so
@@ -841,6 +845,16 @@ vendor/lib64/libhwm.so
 vendor/lib64/libksensor.so
 vendor/lib64/libsensor_custom.so
 
+# Tether offload
+vendor/bin/hw/tetheroffloadservice
+vendor/bin/netdagent
+vendor/etc/init/netdagent.rc
+vendor/etc/init/networksetting.rc
+vendor/etc/init/tetheroffloadservice.rc
+vendor/lib64/libforkexecwrap.so
+vendor/lib64/libifcutils_mtk.so
+vendor/lib64/vendor.mediatek.hardware.netdagent@1.0.so
+
 # Trusted Execution Environment (TEE)
 odm/bin/hw/vendor.oplus.hardware.cryptoeng@1.0-service
 odm/etc/init/vendor.oplus.hardware.cryptoeng@1.0-service_FDE.rc
@@ -892,3 +906,11 @@ vendor/lib64/soter_attk_provision.so
 vendor/lib64/vendor.trustonic.tee.tui@1.0.so
 vendor/lib64/vendor.trustonic.tee@1.0.so
 vendor/lib64/vendor.trustonic.tee@1.1.so
+
+# Wifi
+odm/etc/wifi/txpowerctrl.cfg
+odm/etc/wifi/wifi.cfg
+odm/etc/wifi/wifi_active_channel.cfg
+odm/etc/wifi/wifi_passive_channel.cfg
+vendor/etc/init/init.wlan_drv.rc
+vendor/lib64/libwifi-hal.so:vendor/lib64/libwifi-hal-mtk.so;FIX_SONAME
