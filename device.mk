@@ -53,6 +53,13 @@ PRODUCT_PACKAGES += \
 PRODUCT_AAPT_CONFIG := normal
 PRODUCT_AAPT_PREF_CONFIG := xxhdpi
 
+# DRM
+PRODUCT_PACKAGES += \
+    android.hardware.drm-service-lazy.clearkey \
+    libclearkeycasplugin \
+    libdrmclearkeyplugin \
+    libmockdrmcryptoplugin
+
 # Dynamic Partitions
 PRODUCT_USE_DYNAMIC_PARTITIONS := true
 
