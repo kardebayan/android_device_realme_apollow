@@ -31,6 +31,9 @@ $(call add-vendor-symlink,mt6833/libaiselector.so,lib/libaiselector.so)
 $(call add-vendor-symlink,mt6833/libdpframework.so,lib/libdpframework.so)
 $(call add-vendor-symlink,mt6833/libpq_prot.so,lib/libpq_prot.so)
 
+# Neural networks
+$(call add-vendor-symlink,mt6833/libnir_neon_driver.so,lib64/libnir_neon_driver.so)
+
 # Trusted Execution Environment (TEE)
 $(call add-vendor-symlink,kmsetkey.trustonic.so,lib/hw/kmsetkey.default.so)
 $(call add-vendor-symlink,kmsetkey.trustonic.so,lib64/hw/kmsetkey.default.so)
