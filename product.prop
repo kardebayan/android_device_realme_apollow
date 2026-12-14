@@ -72,3 +72,6 @@ ro.oplus.display.screenhole.positon=72,39:138,105:9
 ro.oplus.lcd.display.screen.underlightsensor.region=656,2,692,38
 ro.oppo.screenhole.positon=72,39:138,105:9
 ro.vendor.display.cabc_debug_level=2
+
+# GNSS
+ro.oplus.mtk_gps_mpe=1
