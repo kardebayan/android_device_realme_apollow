@@ -91,6 +91,46 @@ PRODUCT_COPY_FILES += \
     frameworks/native/data/etc/android.software.opengles.deqp.level-2020-03-01.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.software.opengles.deqp.level.xml \
     frameworks/native/data/etc/android.software.vulkan.deqp.level-2020-03-01.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.software.vulkan.deqp.level.xml
 
+# Media
+PRODUCT_PACKAGES += \
+    android.hardware.media.c2@1.2.vendor \
+    android.hardware.media.omx@1.0-service \
+    libavservices_minijail.vendor \
+    libavservices_minijail_vendor \
+    libcodec2_hidl@1.2.vendor \
+    libcodec2_soft_common.vendor \
+    libcodec2_vndk.vendor \
+    libsfplugin_ccodec_utils.vendor \
+    libstagefright_softomx.vendor
+
+PRODUCT_PACKAGES += \
+    libstagefright_soft_aacdec.vendor \
+    libstagefright_soft_aacenc.vendor \
+    libstagefright_soft_amrdec.vendor \
+    libstagefright_soft_amrnbenc.vendor \
+    libstagefright_soft_amrwbenc.vendor \
+    libstagefright_soft_avcdec.vendor \
+    libstagefright_soft_avcenc.vendor \
+    libstagefright_soft_flacdec.vendor \
+    libstagefright_soft_flacenc.vendor \
+    libstagefright_soft_g711dec.vendor \
+    libstagefright_soft_gsmdec.vendor \
+    libstagefright_soft_hevcdec.vendor \
+    libstagefright_soft_mp3dec.vendor \
+    libstagefright_soft_mpeg2dec.vendor \
+    libstagefright_soft_mpeg4dec.vendor \
+    libstagefright_soft_mpeg4enc.vendor \
+    libstagefright_soft_opusdec.vendor \
+    libstagefright_soft_rawdec.vendor \
+    libstagefright_soft_vorbisdec.vendor \
+    libstagefright_soft_vpxdec.vendor \
+    libstagefright_soft_vpxenc.vendor \
+    libstagefright_softomx_plugin.vendor
+
+PRODUCT_COPY_FILES += \
+    frameworks/av/media/libstagefright/data/media_codecs_google_audio.xml:$(TARGET_COPY_OUT_VENDOR)/etc/media_codecs_google_audio.xml \
+    frameworks/av/media/libstagefright/data/media_codecs_google_video_le.xml:$(TARGET_COPY_OUT_VENDOR)/etc/media_codecs_google_video_le.xml
+
 # Project ID Quota
 $(call inherit-product, $(SRC_TARGET_DIR)/product/emulated_storage.mk)
 
