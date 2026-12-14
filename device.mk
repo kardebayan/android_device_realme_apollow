@@ -56,12 +56,33 @@ PRODUCT_AAPT_PREF_CONFIG := xxhdpi
 # Dynamic Partitions
 PRODUCT_USE_DYNAMIC_PARTITIONS := true
 
+# Fastbootd
+PRODUCT_PACKAGES += \
+    fastbootd
+
 # Graphics
 PRODUCT_PACKAGES += \
     android.hardware.graphics.composer@2.3-service \
     android.hardware.memtrack-service.mediatek \
     android.hardware.renderscript@1.0-impl \
     dmabuf_dump.vendor
+
+# Init
+PRODUCT_PACKAGES += \
+    fstab.mt6833 \
+    init.connectivity.rc \
+    init.connectivity.common.rc \
+    init_connectivity.rc \
+    init.modem.rc \
+    init.mt6833.rc \
+    init.mt6833.usb.rc \
+    init.project.rc \
+    init.recovery.mt6833.rc \
+    init.sensor_2_0.rc \
+    ueventd.mt6833.rc
+
+PRODUCT_COPY_FILES += \
+    $(DEVICE_PATH)/init/fstab.mt6833:$(TARGET_COPY_OUT_RAMDISK)/fstab.mt6833
 
 # Media
 PRODUCT_PACKAGES += \
