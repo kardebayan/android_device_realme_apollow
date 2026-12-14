@@ -2420,3 +2420,35 @@ vendor/etc/init/init.gps_drv.rc
 vendor/etc/init/init.wlan_drv.rc
 vendor/etc/init/init.wmt_drv.rc
 vendor/etc/init/wlan_assistant.rc
+
+# Display (configs)
+odm/bin/hw/vendor.oplus.hardware.displaypanelfeature@1.0-service
+odm/etc/boe_nt37800_2048_nt37800_eyeprotect_data.xml
+odm/etc/boe_nt37800_2048_nt37800_srgb_eyeprotect_data.xml
+odm/etc/init/vendor.oplus.hardware.displaypanelfeature@1.0-service.rc
+odm/etc/samsung2048_ana6705_samsung_eyeprotect_data.xml
+odm/etc/samsung2048_ana6705_samsung_srgb_eyeprotect_data.xml
+odm/etc/tm2048_nt36672c_tm_apollo_eyeprotect_data.xml
+odm/etc/tm2048_nt36672c_tm_apollo_srgb_eyeprotect_data.xml
+odm/etc/tm_nt37701_2048_tm_nt37701_32_eyeprotect_data.xml
+odm/etc/tm_nt37701_2048_tm_nt37701_32_srgb_eyeprotect_data.xml
+odm/etc/tm_nt37800_2048_tm_nt37701_eyeprotect_data.xml
+odm/etc/tm_nt37800_2048_tm_nt37701_srgb_eyeprotect_data.xml
+odm/etc/vintf/manifest/manifest_oplus_displaypanelfeature.xml
+odm/lib/vendor.oplus.hardware.displaypanelfeature@1.0.so
+odm/lib64/vendor.oplus.hardware.displaypanelfeature@1.0.so
+vendor/etc/AbnormalDisplayLog_dynamic.xml
+vendor/etc/VideoLog_dynamic.xml
+vendor/etc/wfd_source_capability.csv
+vendor/res/images/lcd_test_00.png
+vendor/res/images/lcd_test_01.png
+vendor/res/images/lcd_test_02.png
+
+# Display (firmware)
+odm/firmware/tp/21625/FW_NF_ILI7807S_TIANMA.bin
+odm/firmware/tp/21625/FW_NF_ILI7807S_TIANMA_FAE.bin
+odm/firmware/tp/21625/FW_NF_NT36672C_TIANMA.bin
+odm/firmware/tp/21625/FW_NF_NT36672C_TIANMA_FAE.bin
+odm/firmware/tp/21625/FW_NF_NT36672C_TIANMA_TEST.bin
+odm/firmware/tp/21625/LIMIT_NF_ILI7807S_TIANMA.img
+odm/firmware/tp/21625/LIMIT_NF_NT36672C_TIANMA.img
