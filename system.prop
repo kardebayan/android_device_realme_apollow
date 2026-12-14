@@ -21,6 +21,10 @@ bluetooth.profile.sap.server.enabled=false
 # Camera
 ro.camera.sound.forced=0
 
+# Connectivity
+wifi.direct.interface=p2p0
+wifi.interface=wlan0
+
 # Display
 debug.sf.predict_hwc_composition_strategy=0
 
