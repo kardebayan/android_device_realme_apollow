@@ -4,3 +4,6 @@ ro.oplus.camera.video_beauty.prefix=oplus.video.beauty.
 
 # Dalvik
 dalvik.vm.ps-min-first-save-ms=3000
+
+# Misc
+persist.sys.disable_rescue=true

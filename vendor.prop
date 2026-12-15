@@ -342,3 +342,6 @@ ro.hardware.kmsetkey=trustonic
 
 # USB
 vendor.usb.controller=musb-hdrc
+
+# Misc
+ro.incremental.enable=yes

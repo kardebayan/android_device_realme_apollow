@@ -7,3 +7,6 @@ ro.separate.soft=216A0
 
 # Radio
 ro.boot.product.hardware.sku=dsds
+
+# Oplus
+ro.build.release_type=true
