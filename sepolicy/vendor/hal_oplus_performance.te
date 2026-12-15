@@ -17,3 +17,6 @@ allow hal_oplus_performance { hal_audio_default hal_fingerprint_default }:file r
 # Clients
 allow { hal_audio_default hal_fingerprint_default } hal_oplus_performance_hwservice:hwservice_manager find;
 binder_call({ hal_audio_default hal_fingerprint_default }, hal_oplus_performance)
+
+# Storage info
+r_dir_file(hal_oplus_performance, proc_devinfo_file)
