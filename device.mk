@@ -88,6 +88,12 @@ PRODUCT_PACKAGES += \
 # Dynamic Partitions
 PRODUCT_USE_DYNAMIC_PARTITIONS := true
 
+# Face
+PRODUCT_PACKAGES += \
+    android.hardware.biometrics.common-V1-ndk.vendor \
+    android.hardware.biometrics.face-V1-ndk.vendor \
+    libcamera2ndk_vendor
+
 # Factory
 PRODUCT_PACKAGES += \
     android.hardware.health@2.0.vendor \
