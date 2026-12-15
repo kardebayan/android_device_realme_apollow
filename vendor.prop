@@ -121,6 +121,19 @@ ro.hardware.vulkan=mali
 ro.opengles.version=196610
 ro.vendor.composer_version=2.3
 
+# LMK
+persist.sys.oplus.nandswap=true
+ro.lmk.downgrade_pressure=60
+ro.lmk.kill_timeout_ms=100
+ro.lmk.nandswap_version=2
+ro.lmk.psi_complete_stall_ms=500
+ro.lmk.psi_complete_stall_ms_dup=150
+ro.lmk.psi_scrit_complete_stall_ms=150
+ro.lmk.swap_free_low_percentage=20
+ro.lmk.swap_is_low_kill_enable=1
+ro.lmk.thrashing_limit=30
+ro.lmk.thrashing_limit_decay=20
+
 # Log tags
 persist.log.tag.AT=I
 persist.log.tag.AdnRecord=I
