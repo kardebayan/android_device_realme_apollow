@@ -69,3 +69,32 @@ ro.vendor.mtk_telephony_add_on_policy=0
 vendor.mtk.hbt.enabled=0
 vendor.rild.libargs=-d /dev/ttyC0
 vendor.rild.libpath=mtk-ril.so
+
+# Misc
+hbt.debug=off
+persist.vendor.pms_removable=1
+qemu.hw.mainkeys=0
+ro.base_build=noah
+ro.build.keys=release-keys
+ro.iorapd.enable=false
+ro.kernel.zio=38,108,105,16
+ro.mediatek.rsc_name=default
+ro.mediatek.version.branch=alps-mp-t0.mssi1.tc16sp-pr1
+ro.mediatek.version.build.branch=
+ro.product.current_rsc_path=/product/etc/rsc/default
+ro.support_one_handed_mode=true
+ro.sys_ext.current_rsc_path=/system_ext/etc/rsc/default
+ro.vendor.customer_logpath=/data
+ro.vendor.have_aee_feature=1
+ro.vendor.mtk_power_off_alarm_test=1
+ro.zygote.preload.enable=0
+sys.ipo.disable=1
+sys.ipo.pwrdncap=2
+
+# Oplus
+ro.oplus.image.system.version=.76387b6e
+ro.sys.current_rsc_path=/system/etc/rsc/default
+ro.sys.usb.bicr=no
+ro.sys.usb.charging.only=yes
+ro.sys.usb.mtp.whql.enable=0
+ro.sys.usb.storage.type=mtp
