@@ -1,0 +1,19 @@
+type hal_oplus_performance, domain;
+type hal_oplus_performance_exec, exec_type, vendor_file_type, file_type;
+init_daemon_domain(hal_oplus_performance)
+
+type hal_oplus_performance_hwservice, hwservice_manager_type;
+
+hwbinder_use(hal_oplus_performance)
+add_hwservice(hal_oplus_performance, hal_oplus_performance_hwservice)
+get_prop(hal_oplus_performance, hwservicemanager_prop)
+
+allow hal_oplus_performance proc_version:file r_file_perms;
+
+# setUx writes /proc/<pid>/task/<tid>/ux_state of its clients
+allow hal_oplus_performance { hal_audio_default hal_fingerprint_default }:dir r_dir_perms;
+allow hal_oplus_performance { hal_audio_default hal_fingerprint_default }:file rw_file_perms;
+
+# Clients
+allow { hal_audio_default hal_fingerprint_default } hal_oplus_performance_hwservice:hwservice_manager find;
+binder_call({ hal_audio_default hal_fingerprint_default }, hal_oplus_performance)
