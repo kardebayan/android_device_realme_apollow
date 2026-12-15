@@ -7,3 +7,6 @@ dalvik.vm.ps-min-first-save-ms=3000
 
 # Radio
 ro.com.android.dataroaming=false
+
+# Misc
+persist.sys.disable_rescue=true
