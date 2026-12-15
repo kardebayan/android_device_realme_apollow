@@ -98,3 +98,15 @@ ro.oplus.radio.vonr_status=0
 ro.product.hw=216A0
 ro.vendor.oplus.modemdump_enable=1
 ro.vendor.oplus.radio.sar_regionmark=IN
+
+# Misc
+ro.mediatek.platform=MT6833
+ro.oem.key1=IN
+ro.setupwizard.rotation_locked=true
+ro.vendor.mediatek.version.release=RMX3381export_11_F.10_2024060417420106
+
+# Oplus
+persist.sys.oplus.region=IN
+ro.oplus.image.my_engineering.type=release
+ro.vendor.oplus.market.name=realme 8s 5G
+ro.vendor.oplus.regionmark=IN

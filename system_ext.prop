@@ -29,3 +29,6 @@ persist.vendor.radio.poweron_opt=1
 ro.com.android.dataroaming=false
 ro.config.notification_sim2=notification_002.ogg
 ro.config.ringtone_sim2=ringtone_000.ogg
+
+# Misc
+persist.sys.disable_rescue=true

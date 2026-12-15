@@ -69,3 +69,13 @@ ro.vendor.mtk_telephony_add_on_policy=0
 vendor.mtk.hbt.enabled=0
 vendor.rild.libargs=-d /dev/ttyC0
 vendor.rild.libpath=mtk-ril.so
+
+# Misc
+qemu.hw.mainkeys=0
+ro.product.current_rsc_path=/product/etc/rsc/default
+ro.support_one_handed_mode=true
+ro.sys_ext.current_rsc_path=/system_ext/etc/rsc/default
+ro.vendor.have_aee_feature=1
+
+# Oplus
+ro.sys.current_rsc_path=/system/etc/rsc/default

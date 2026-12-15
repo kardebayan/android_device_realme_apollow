@@ -482,3 +482,8 @@ ro.mtk_key_manager_support=1
 
 # USB
 vendor.usb.controller=musb-hdrc
+
+# Misc
+ro.incremental.enable=yes
+ro.logd.kernel=false
+ro.oem_unlock_supported=1
