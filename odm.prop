@@ -15,5 +15,9 @@ ro.oplus.screenhole.border=16
 # Fingerprint
 ro.separate.soft=216A0
 
+# LMK
+persist.sys.oplus.nandswap.condition=true
+ro.lmk.limit_killing_array_kb=2097152,2097152,1258291,665600
+
 # Radio
 ro.boot.product.hardware.sku=dsds
