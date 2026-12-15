@@ -6,6 +6,9 @@
 # Oplus performance
 /(vendor|odm)/bin/hw/vendor\.oplus\.hardware\.performance@1\.0-service    u:object_r:hal_oplus_performance_exec:s0
 
+# zram
+/vendor/bin/swap_enable\.sh    u:object_r:vendor_swap_enable_shell_exec:s0
+
 # Face
 /odm/bin/hw/vendor\.oplus\.hardware\.biometrics\.face@1\.0-service    u:object_r:hal_face_oplus_exec:s0
 /data/vendor_de/[0-9]+/\.?(faceauth|facedldata|faceunlock)(/.*)?    u:object_r:face_vendor_data_file:s0

@@ -4,3 +4,8 @@ type sysfs_fpc, fs_type, sysfs_type;
 # Oplus proc nodes
 type oplus_project_proc, fs_type, proc_type;
 type proc_devinfo_file, fs_type, proc_type;
+
+# zram
+type oplus_kswapd_threads, fs_type, proc_type;
+type proc_compaction_proactiveness, fs_type, proc_type;
+type sysfs_oplus_zram, fs_type, sysfs_type;

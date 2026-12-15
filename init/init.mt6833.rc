@@ -104,13 +104,13 @@ on early-fs
     write /proc/bootprof "INIT:early-fs"
 
 #ifdef OPLUS_FEATURE_ZRAM_OPT
-service swap_enable_init /vendor/bin/sh /vendor/bin/swap_enable.sh configure_memory_parameters
+service swap_enable_init /vendor/bin/swap_enable.sh configure_memory_parameters
     user root
     group system
     disabled
     oneshot
 
-service readahead_init /vendor/bin/sh /vendor/bin/swap_enable.sh configure_read_ahead_kb_values
+service readahead_init /vendor/bin/swap_enable.sh configure_read_ahead_kb_values
     user root
     disabled
     oneshot
