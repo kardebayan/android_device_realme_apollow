@@ -1,0 +1,1 @@
+allow hal_audio_default oplus_project_proc:file r_file_perms;
