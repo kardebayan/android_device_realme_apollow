@@ -28,6 +28,9 @@ wifi.interface=wlan0
 # Display
 debug.sf.predict_hwc_composition_strategy=0
 
+# FUSE
+persist.sys.fuse.passthrough.enable=true
+
 # LMK
 ro.config.per_app_memcg=false
 
