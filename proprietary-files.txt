@@ -3541,6 +3541,23 @@ vendor/lib64/vendor.trustonic.tee.tui@1.0.so
 vendor/lib64/vendor.trustonic.tee@1.0.so
 vendor/lib64/vendor.trustonic.tee@1.1.so
 
+# UFS (firmware)
+odm/firmware/ufs/MICRON-MT128GASAO4U21.bin
+odm/firmware/ufs/MICRON-MT128GAXAU2U22.bin
+odm/firmware/ufs/MICRON-MT256GAXAU4U22.bin
+odm/firmware/ufs/SAMSUNG-KM2L9001CM-B518.bin
+odm/firmware/ufs/SAMSUNG-KM5P9001DM-B424.bin
+odm/firmware/ufs/SAMSUNG-KM8F8001MM-B813.bin
+odm/firmware/ufs/SAMSUNG-KM8F9001JM-B813.bin
+odm/firmware/ufs/SAMSUNG-KM8V9001JM-B813.bin
+odm/firmware/ufs/SKhynix-H9HQ15AECMBDAR.bin
+odm/firmware/ufs/SKhynix-H9QT1GGBN6X129.bin
+odm/firmware/ufs/YMTC-YMUS7A4TB2A2C1.bin
+odm/firmware/ufs/YMTC-YMUS7B2TE1A2C1.bin
+odm/firmware/ufs/YMTC-YMUS8A4TB3A2C1.bin
+odm/firmware/ufs/YMTC-YMUS8B2TE2A2C1.bin
+odm/firmware/ufs/move_target_ufs_fw_to_oplusreserve1.sh
+
 # WiFi
 odm/bin/hw/vendor.oplus.hardware.wifi@1.1-service
 odm/bin/init.vendor.wifi.autochmod.sh
