@@ -29,6 +29,9 @@ wifi.interface=wlan0
 debug.sf.enable_transaction_tracing=false
 debug.sf.predict_hwc_composition_strategy=0
 
+# LMK
+ro.config.per_app_memcg=false
+
 # Log tags
 persist.log.tag.BufferQueueProducer=I
 

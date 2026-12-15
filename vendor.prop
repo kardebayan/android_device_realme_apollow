@@ -84,6 +84,14 @@ ro.hardware.hwcomposer=mtk_common
 ro.hardware.vulkan=mali
 ro.opengles.version=196610
 
+# LMK
+ro.lmk.downgrade_pressure=60
+ro.lmk.kill_timeout_ms=100
+ro.lmk.psi_complete_stall_ms=500
+ro.lmk.swap_free_low_percentage=20
+ro.lmk.thrashing_limit=30
+ro.lmk.thrashing_limit_decay=20
+
 # Log tags
 persist.log.tag.AT=I
 persist.log.tag.AdnRecord=I
