@@ -1,0 +1,2 @@
+r_dir_file(mtk_hal_pq, proc_devinfo_file)
+allow mtk_hal_pq oplus_project_proc:file r_file_perms;
