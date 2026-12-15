@@ -2511,6 +2511,33 @@ vendor/lib64/liburee_meta_drmkeyinstall.so
 vendor/lib64/libwvhidl.so
 vendor/lib64/mediadrm/libwvdrmengine.so
 
+# Factory
+odm/bin/engineer_vendor_shell.sh
+odm/bin/hw/vendor-oplus-hardware-engineer@1.0-service
+odm/bin/mtkftm
+odm/etc/DownloadModeKey/MT6833_C
+odm/etc/init/vendor-oplus-hardware-engineer@1.0-service.rc
+odm/etc/init/vendor_engineermode.rc
+odm/etc/vintf/manifest/manifest_engineer.xml
+odm/lib/vendor.oplus.hardware.engineer@1.0.so
+odm/lib64/vendor.oplus.hardware.engineer@1.0.so
+vendor/bin/doeapp-memtester
+vendor/bin/doeapp-sat
+vendor/bin/factory
+vendor/bin/meta_tst
+vendor/bin/rttv
+vendor/etc/factory.ini
+vendor/etc/init/hw/factory_init.project.rc
+vendor/etc/init/hw/factory_init.rc
+vendor/etc/init/hw/meta_init.project.rc
+vendor/etc/init/hw/meta_init.rc
+vendor/etc/init/hw/meta_init.vendor.rc
+vendor/lib/libminiui.so
+vendor/lib/libpixelflinger.so
+vendor/lib64/libfft_vendor.so
+vendor/lib64/libminiui.so
+vendor/lib64/libpixelflinger.so
+
 # Fuelgauge
 odm/bin/hw/vendor.oplus.hardware.charger@1.0-service
 odm/etc/init/vendor.oplus.hardware.charger@1.0-service.rc
