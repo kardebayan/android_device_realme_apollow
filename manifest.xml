@@ -245,6 +245,11 @@
         <fqname>@1.0::IOplusAppRadio/oplus_app_slot1</fqname>
         <fqname>@1.0::IOplusAppRadio/oplus_app_slot2</fqname>
     </hal>
+    <hal format="hidl">
+        <name>vendor.oplus.hardware.performance</name>
+        <transport>hwbinder</transport>
+        <fqname>@1.0::IPerformance/default</fqname>
+    </hal>
     <hal format="aidl">
         <name>vendor.oplus.hardware.radio</name>
         <version>1</version>
