@@ -2404,6 +2404,13 @@ vendor/firmware/remoteproc_scp
 vendor/firmware/soc2_2_ram_mcu_1_1_hdr.bin
 vendor/firmware/soc2_2_ram_mcu_1a_1_hdr.bin
 
+# Debug
+vendor/bin/AgentTest
+vendor/bin/dconfig
+vendor/bin/dreport
+vendor/bin/mrdump_tool
+vendor/etc/init/mtklog.rc
+
 # Display (configs)
 odm/bin/hw/vendor.oplus.hardware.displaypanelfeature@1.0-service
 odm/etc/boe_nt37800_2048_nt37800_eyeprotect_data.xml
