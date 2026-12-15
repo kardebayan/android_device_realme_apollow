@@ -68,6 +68,9 @@ function blob_fixup() {
         odm/etc/init/vendor.oplus.hardware.cryptoeng@1.0-service_FDE.rc)
             sed -i '/^\s*mkdir \/data\/vendor_de 0770 system system$/d' "${2}"
             ;;
+        vendor/bin/factory)
+            "${PATCHELF}" --replace-needed "android.hardware.light-V1-ndk_platform.so" "android.hardware.light-V1-ndk.so" "${2}"
+            ;;
         vendor/bin/hw/android.hardware.lights-service.mediatek)
             "${PATCHELF}" --replace-needed "android.hardware.light-V1-ndk_platform.so" "android.hardware.light-V1-ndk.so" "${2}"
             ;;
