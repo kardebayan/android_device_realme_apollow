@@ -100,19 +100,6 @@ on charger
 on early-fs
     write /proc/bootprof "INIT:early-fs"
 
-#ifdef OPLUS_FEATURE_ZRAM_OPT
-service swap_enable_init /vendor/bin/sh /vendor/bin/swap_enable.sh configure_memory_parameters
-    user root
-    group system
-    disabled
-    oneshot
-
-service readahead_init /vendor/bin/sh /vendor/bin/swap_enable.sh configure_read_ahead_kb_values
-    user root
-    disabled
-    oneshot
-#endif
-
 on fs
     write /proc/bootprof "INIT:fs"
 
@@ -128,12 +115,6 @@ on fs
     write /proc/sys/vm/page-cluster 0
     write /proc/sys/vm/swappiness 100
     write /sys/kernel/mm/swap/vma_ra_enabled false
-#ifdef OPLUS_FEATURE_ZRAM_OPT
-    chmod +x /vendor/bin/swap_enable.sh
-    start swap_enable_init
-#else
-    # swapon_all /vendor/etc/fstab.enableswap
-#endif
 
 #ifdef OPLUS_FEATURE_PHOENIX
 #Martin.li@Stability,2021/5/26 fix system process have no access to /mnt/vendor
@@ -229,9 +210,6 @@ on post-fs-data
     # AudioDump
     mkdir /data/vendor/audiohal 0771 system audio
     mkdir /data/vendor/audiohal/audio_param 0771 system audio
-
-    # zram
-    #swapon_all /vendor/etc/fstab.enableswap
 
     # boot time fs tune
     write /sys/block/mmcblk0/queue/iostats 0
@@ -1049,7 +1027,12 @@ on property:sys.boot_completed=1
     write /sys/block/dm-3/queue/read_ahead_kb 128
     write /sys/block/dm-4/queue/read_ahead_kb 128
     write /sys/block/dm-5/queue/read_ahead_kb 128
-    start readahead_init
+    # Enable zram
+    swapon_all /vendor/etc/fstab.enableswap
+    write /proc/sys/vm/watermark_scale_factor 25
+
+    # Set read ahead for /data
+    write /dev/sys/block/by-name/userdata/queue/read_ahead_kb 512
 
 on property:sys.boot_completed=1
     restart android-hardware-media-c2-hal-1-2
