@@ -6,3 +6,13 @@ genfscon sysfs /devices/platform/fpc_interrupt u:object_r:sysfs_fpc:s0
 genfscon proc /devinfo                       u:object_r:proc_devinfo_file:s0
 genfscon proc /oplusVersion/engVersion       u:object_r:oplus_project_proc:s0
 genfscon proc /oplusVersion/prjName          u:object_r:oplus_project_proc:s0
+
+# zram
+genfscon proc /sys/vm/compaction_proactiveness   u:object_r:proc_compaction_proactiveness:s0
+genfscon proc /sys/vm/direct_swappiness         u:object_r:proc_swappiness:s0
+genfscon proc /sys/vm/kswapd_threads            u:object_r:oplus_kswapd_threads:s0
+genfscon proc /sys/vm/swappiness_threshold1_size u:object_r:proc_swappiness:s0
+genfscon proc /sys/vm/swappiness_threshold2_size u:object_r:proc_swappiness:s0
+genfscon proc /sys/vm/vm_swappiness_threshold1  u:object_r:proc_swappiness:s0
+genfscon proc /sys/vm/vm_swappiness_threshold2  u:object_r:proc_swappiness:s0
+genfscon sysfs /module/oplus_bsp_zram_opt       u:object_r:sysfs_oplus_zram:s0
