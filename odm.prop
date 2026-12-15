@@ -21,3 +21,33 @@ ro.lmk.limit_killing_array_kb=2097152,2097152,1258291,665600
 
 # Radio
 ro.boot.product.hardware.sku=dsds
+
+# Misc
+persist.sys.alwayson.enable=false
+persist.sys.assert.enabletip=0
+persist.sys.assert.panic=false
+persist.sys.assert.state=false
+persist.sys.dump=0
+persist.sys.log.user=1
+persist.sys.mtk.pwkdump=0
+persist.sys.powerkeydump=0
+persist.vendor.engineer.hide.log=6996
+persist.vendor.engineer.hide.warn=6776
+persist.version.confidential=false
+ro.build.kernel.id=4.19.191
+ro.build.release_type=true
+ro.product.bootreg.disable.command=true
+ro.product.cuptsm=REALME|ESE|01|02
+ro.soc.manufacturer=Mediatek
+ro.vendor.product.device.oem=RE58A0L1
+ro.vendor.product.oem=RMX3381
+ro.version.confidential=false
+
+# Oplus
+persist.sys.oppo.fusionlight=true
+ro.oplus.image.odm.type=216A0
+ro.oplus.image.odm.version=version_stub.9980c2fb
+ro.oplus.minidump.kernel.log.support=true
+ro.oplus.nfc.support.tee=true
+ro.sys.reserve.integrate=true
+sys.oplus.pin_launcher_bytes=12582912

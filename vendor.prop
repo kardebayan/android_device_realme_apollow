@@ -480,3 +480,25 @@ ro.vendor.mtk.sensor.support=yes
 # TEE
 ro.hardware.kmsetkey=trustonic
 ro.mtk_key_manager_support=1
+
+# Misc
+persist.adb.nonblocking_ffs=0
+persist.vendor.factory.GB2312=yes
+ro.incremental.enable=yes
+ro.logd.kernel=false
+ro.netflix.bsp_rev=MTK6833-32817-1
+ro.oem_unlock_supported=1
+ro.vendor.aee.convert64=0
+ro.vendor.ap_info_monitor=0
+ro.vendor.have_aeev_feature=1
+ro.vendor.mediatek.rsc_name=default
+ro.vendor.mediatek.version.branch=alps-mp-s0.mp1.tc16sp-pr8
+ro.vendor.mtk_emmc_support=1
+ro.vendor.mtk_f2fs_enable=1
+ro.vendor.mtk_prefer_64bit_proc=0
+ro.vendor.mtk_ufs_support=1
+ro.vendor.sys.current_rsc_path=/system/etc/rsc/default
+ro.vendor.vnd.current_rsc_path=/vendor/etc/rsc/default
+
+# Oplus
+ro.oplus.image.vendor.version=.3b483c1e
