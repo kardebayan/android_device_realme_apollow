@@ -2430,6 +2430,13 @@ vendor/etc/init/init.wlan_drv.rc
 vendor/etc/init/init.wmt_drv.rc
 vendor/etc/init/wlan_assistant.rc
 
+# Debug
+vendor/bin/AgentTest
+vendor/bin/dconfig
+vendor/bin/dreport
+vendor/bin/mrdump_tool
+vendor/etc/init/mtklog.rc
+
 # Display (configs)
 odm/bin/hw/vendor.oplus.hardware.displaypanelfeature@1.0-service
 odm/etc/boe_nt37800_2048_nt37800_eyeprotect_data.xml
