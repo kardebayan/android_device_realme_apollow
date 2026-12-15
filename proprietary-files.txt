@@ -2466,6 +2466,14 @@ vendor/lib64/liburee_meta_drmkeyinstall.so
 vendor/lib64/libwvhidl.so
 vendor/lib64/mediadrm/libwvdrmengine.so
 
+# Face
+odm/bin/hw/vendor.oplus.hardware.biometrics.face@1.0-service
+odm/etc/init/vendor.oplus.hardware.biometrics.face@1.0-service.rc
+odm/etc/vintf/manifest/manifest_oplus_face.xml
+odm/lib/libstface_fd_api.so
+odm/lib64/libstface_fd_api.so
+odm/lib64/libstfaceunlockppl.so
+
 # Factory
 odm/bin/engineer_vendor_shell.sh
 odm/bin/hw/vendor-oplus-hardware-engineer@1.0-service
