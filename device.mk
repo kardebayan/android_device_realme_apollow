@@ -88,6 +88,12 @@ PRODUCT_PACKAGES += \
 # Dynamic Partitions
 PRODUCT_USE_DYNAMIC_PARTITIONS := true
 
+# Factory
+PRODUCT_PACKAGES += \
+    android.hardware.health@2.0.vendor \
+    android.hardware.light@2.0.vendor \
+    libtinycompress
+
 # Fastbootd
 PRODUCT_PACKAGES += \
     android.hardware.fastboot@1.1-impl-mock \
