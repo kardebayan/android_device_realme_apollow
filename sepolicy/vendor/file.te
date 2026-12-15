@@ -1,2 +1,6 @@
 type proc_fp_id, fs_type, proc_type;
 type sysfs_fpc, fs_type, sysfs_type;
+
+# Oplus proc nodes
+type oplus_project_proc, fs_type, proc_type;
+type proc_devinfo_file, fs_type, proc_type;

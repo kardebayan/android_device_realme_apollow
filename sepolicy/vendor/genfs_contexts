@@ -1,3 +1,8 @@
 # Fingerprint
 genfscon proc /fp_id                         u:object_r:proc_fp_id:s0
 genfscon sysfs /devices/platform/fpc_interrupt u:object_r:sysfs_fpc:s0
+
+# Oplus proc nodes
+genfscon proc /devinfo                       u:object_r:proc_devinfo_file:s0
+genfscon proc /oplusVersion/engVersion       u:object_r:oplus_project_proc:s0
+genfscon proc /oplusVersion/prjName          u:object_r:oplus_project_proc:s0
