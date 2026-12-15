@@ -55,6 +55,10 @@ fi
 
 function blob_fixup() {
     case "${1}" in
+        odm/bin/hw/vendor.oplus.hardware.biometrics.face@1.0-service)
+            "${PATCHELF}" --replace-needed "android.hardware.biometrics.common-V1-ndk_platform.so" "android.hardware.biometrics.common-V1-ndk.so" "${2}"
+            "${PATCHELF}" --replace-needed "android.hardware.biometrics.face-V1-ndk_platform.so" "android.hardware.biometrics.face-V1-ndk.so" "${2}"
+            ;;
         odm/etc/init/vendor.oplus.hardware.biometrics.fingerprint@2.1-service.rc)
             sed -i '/^service oplus_fingerprints_sh/,/^\s*oneshot/d' "${2}"
             ;;
