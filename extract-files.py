@@ -29,6 +29,11 @@ lib_fixups: lib_fixups_user_type = {
 }
 
 blob_fixups: blob_fixups_user_type = {
+    'odm/bin/hw/vendor.oplus.hardware.biometrics.face@1.0-service': blob_fixup()
+        .replace_needed('android.hardware.biometrics.common-V1-ndk_platform.so', 'android.hardware.biometrics.common-V1-ndk.so')
+        .replace_needed('android.hardware.biometrics.face-V1-ndk_platform.so', 'android.hardware.biometrics.face-V1-ndk.so'),
+    'odm/etc/init/vendor.oplus.hardware.biometrics.face@1.0-service.rc': blob_fixup()
+        .regex_replace(r'(?m)^[ \t]*mkdir /data/vendor_de 0770 system system\n', ''),
     'odm/etc/init/vendor.oplus.hardware.cryptoeng@1.0-service_FDE.rc': blob_fixup()
         .regex_replace(r'(?m)^[ \t]*mkdir /data/vendor_de 0770 system system\n', ''),
     'odm/etc/init/vendor.oplus.hardware.biometrics.fingerprint@2.1-service.rc': blob_fixup()

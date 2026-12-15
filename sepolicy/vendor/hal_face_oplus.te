@@ -1,0 +1,37 @@
+type hal_face_oplus, domain;
+hal_server_domain(hal_face_oplus, hal_face)
+
+type hal_face_oplus_exec, exec_type, vendor_file_type, file_type;
+init_daemon_domain(hal_face_oplus)
+
+hwbinder_use(hal_face_oplus)
+get_prop(hal_face_oplus, hwservicemanager_prop)
+
+hal_client_domain(hal_face_oplus, hal_graphics_allocator)
+allow hal_face_oplus hal_graphics_mapper_hwservice:hwservice_manager find;
+
+# Camera (libcamera2ndk_vendor) and sensors
+allow hal_face_oplus fwk_camera_hwservice:hwservice_manager find;
+allow hal_face_oplus fwk_sensor_hwservice:hwservice_manager find;
+binder_call(hal_face_oplus, cameraserver)
+
+allow hal_face_oplus self:process execmem;
+
+allow hal_face_oplus vendor_file_type:dir r_dir_perms;
+allow hal_face_oplus vendor_file_type:file { r_file_perms execute };
+allow hal_face_oplus same_process_hal_file:file { r_file_perms execute };
+
+# Devices
+allow hal_face_oplus gpu_device:dir search;
+allow hal_face_oplus { gpu_device mobicore_user_device tee_device uhid_device }:chr_file rw_file_perms;
+allow hal_face_oplus ion_device:chr_file r_file_perms;
+
+# Nodes
+allow hal_face_oplus { proc_ged proc_perfmgr sysfs_devinfo sysfs_gpu }:file r_file_perms;
+allow hal_face_oplus oplus_project_proc:dir r_dir_perms;
+allow hal_face_oplus oplus_project_proc:file r_file_perms;
+
+# Data
+allow hal_face_oplus mnt_vendor_file:dir search;
+allow hal_face_oplus face_vendor_data_file:dir create_dir_perms;
+allow hal_face_oplus face_vendor_data_file:file create_file_perms;
