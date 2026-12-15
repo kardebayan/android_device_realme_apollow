@@ -2992,6 +2992,12 @@ vendor/lib64/libhwm.so
 vendor/lib64/vendor.mediatek.hardware.nvram@1.0.so
 vendor/lib64/vendor.mediatek.hardware.nvram@1.1.so
 
+# Oplus performance
+odm/bin/hw/vendor.oplus.hardware.performance@1.0-service
+odm/etc/init/vendor.oplus.hardware.performance@1.0-service.rc
+vendor/lib/vendor.oplus.hardware.performance@1.0.so
+vendor/lib64/vendor.oplus.hardware.performance@1.0.so
+
 # Power
 odm/bin/hw/vendor.oplus.hardware.gameopt@1.0-service
 odm/bin/hw/vendor.oplus.hardware.olc@2.0-service
