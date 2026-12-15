@@ -2433,6 +2433,29 @@ vendor/etc/init/init.wlan_drv.rc
 vendor/etc/init/init.wmt_drv.rc
 vendor/etc/init/wlan_assistant.rc
 
+# Debug
+vendor/bin/AgentTest
+vendor/bin/aee_aedv
+vendor/bin/aee_aedv64
+vendor/bin/aee_dumpstatev
+vendor/bin/aeev
+vendor/bin/dconfig
+vendor/bin/dreport
+vendor/bin/hw/vendor.mediatek.hardware.aee@1.1-service
+vendor/bin/loghidlvendorservice
+vendor/bin/mrdump_tool
+vendor/etc/aee-commit
+vendor/etc/aee-config
+vendor/etc/init/aee_aedv.rc
+vendor/etc/init/aee_aedv64.rc
+vendor/etc/init/hw/init.aee.rc
+vendor/etc/init/loghidlvendorservice.rc
+vendor/etc/init/mtklog.rc
+vendor/etc/init/vendor.mediatek.hardware.aee@1.1-service.rc
+vendor/lib64/vendor.mediatek.hardware.aee@1.0.so
+vendor/lib64/vendor.mediatek.hardware.aee@1.1.so
+vendor/lib64/vendor.mediatek.hardware.log@1.0.so
+
 # Display (configs)
 odm/bin/hw/vendor.oplus.hardware.displaypanelfeature@1.0-service
 odm/etc/boe_nt37800_2048_nt37800_eyeprotect_data.xml
