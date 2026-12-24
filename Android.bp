@@ -6,3 +6,39 @@
 
 soong_namespace {
 }
+
+cc_prebuilt_library_shared {
+    name: "libui-v32",
+    vendor: true,
+    strip: {
+        none: true,
+    },
+    shared_libs: [
+        "android.hardware.graphics.allocator@2.0",
+        "android.hardware.graphics.allocator@3.0",
+        "android.hardware.graphics.allocator@4.0",
+        "android.hardware.graphics.common-V7-ndk",
+        "android.hardware.graphics.common@1.2",
+        "android.hardware.graphics.mapper@2.0",
+        "android.hardware.graphics.mapper@2.1",
+        "android.hardware.graphics.mapper@3.0",
+        "android.hardware.graphics.mapper@4.0",
+        "libbase",
+        "libcutils",
+        "libgralloctypes",
+        "libhidlbase",
+        "libsync",
+        "libutils",
+        "liblog",
+        "libc++",
+        "libc",
+        "libm",
+        "libdl",
+    ],
+    target: {
+        android_arm64: {
+            srcs: ["vndk/v32/arm64/libui-v32.so"],
+        },
+    },
+    compile_multilib: "64",
+}

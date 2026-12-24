@@ -14,6 +14,7 @@ from extract_utils.main import (
 )
 
 namespace_imports = [
+    'device/realme/apollow',
     'hardware/mediatek',
 ]
 
