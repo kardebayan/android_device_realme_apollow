@@ -62,6 +62,8 @@ blob_fixups: blob_fixups_user_type = {
         .regex_replace(r'(?m)^[ \t]*mkdir /data/vendor_de 0770 system system\n', ''),
     'odm/etc/init/vendor.oplus.hardware.biometrics.fingerprint@2.1-service.rc': blob_fixup()
         .regex_replace(r'(?ms)^service oplus_fingerprints_sh.*?^[ \t]*oneshot[^\n]*\n', ''),
+    'odm/etc/init/subsys_daemon.rc': blob_fixup()
+        .regex_replace('(?m) vendor_qti_diag$', ''),
     'vendor/bin/factory': blob_fixup()
         .replace_needed('android.hardware.light-V1-ndk_platform.so', 'android.hardware.light-V1-ndk.so'),
     'vendor/bin/hw/android.hardware.media.c2@1.2-mediatek-64b': blob_fixup()
