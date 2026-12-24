@@ -57,3 +57,38 @@ cc_prebuilt_library_shared {
     },
     compile_multilib: "64",
 }
+
+prebuilt_hidl_interfaces {
+    name: "hidl_oplus_engineer_interface",
+    interfaces: [
+        "vendor.oplus.hardware.engineer@1.0::IEngineer",
+    ],
+}
+
+prebuilt_hidl_interfaces {
+    name: "hidl_oplus_transmessage_interface",
+    interfaces: [
+        "vendor.oplus.hardware.transmessage@1.0::ITransmessge",
+    ],
+}
+
+prebuilt_hidl_interfaces {
+    name: "hidl_oplus_engcamera_interface",
+    interfaces: [
+        "vendor.oplus.hardware.engcamera@1.0::IEngCamera",
+    ],
+}
+
+prebuilt_hidl_interfaces {
+    name: "hidl_oplus_olc_interface",
+    interfaces: [
+        "vendor.oplus.hardware.olc@2.0::IOplusLogCore",
+    ],
+}
+
+prebuilt_hidl_interfaces {
+    name: "hidl_oplus_rpmh_interface",
+    interfaces: [
+        "vendor.oplus.hardware.rpmh@2.0::IRpmh",
+    ],
+}

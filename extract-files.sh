@@ -87,6 +87,9 @@ function blob_fixup() {
         odm/etc/init/vendor.oplus.hardware.biometrics.fingerprint@2.1-service.rc)
             sed -i '/^service oplus_fingerprints_sh/,/^\s*oneshot/d' "${2}"
             ;;
+        odm/etc/init/subsys_daemon.rc)
+            sed -i 's/ vendor_qti_diag$//' "${2}"
+            ;;
         vendor/bin/factory)
             "${PATCHELF}" --replace-needed "android.hardware.light-V1-ndk_platform.so" "android.hardware.light-V1-ndk.so" "${2}"
             ;;
