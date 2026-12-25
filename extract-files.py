@@ -20,6 +20,7 @@ from extract_utils.main import (
 namespace_imports = [
     'device/realme/apollow',
     'hardware/mediatek',
+    'hardware/mediatek/libmtkperf_client',
     'hardware/oplus',
 ]
 
@@ -76,8 +77,6 @@ blob_fixups: blob_fixups_user_type = {
         .add_needed('libutils-v32.so'),
     'vendor/lib64/hw/sensors.mt6833.so': blob_fixup()
         .replace_needed('libstagefright_foundation.so', 'libstagefright_foundation-v33.so'),
-    ('vendor/bin/hw/vendor.mediatek.hardware.mtkpower@1.0-service', 'vendor/lib64/android.hardware.power-service-mediatek.so'): blob_fixup()
-        .replace_needed('android.hardware.power-V2-ndk_platform.so', 'android.hardware.power-V2-ndk.so'),
     ('vendor/bin/hw/android.hardware.gnss-service.mediatek', 'vendor/lib64/hw/android.hardware.gnss-impl-mediatek.so'): blob_fixup()
         .replace_needed('android.hardware.gnss-V1-ndk_platform.so', 'android.hardware.gnss-V1-ndk.so'),
     'vendor/bin/mtk_agpsd': blob_fixup()
@@ -153,11 +152,9 @@ blob_fixups: blob_fixups_user_type = {
         'vendor/bin/dconfig',
         'vendor/lib/hw/audio.primary.mt6833.so',
         'vendor/lib/hw/vendor.mediatek.hardware.pq@2.15-impl.so',
-        'vendor/lib/libpowerhal.so',
         'vendor/lib/librt_extamp_intf.so',
         'vendor/lib64/hw/audio.primary.mt6833.so',
         'vendor/lib64/hw/vendor.mediatek.hardware.pq@2.15-impl.so',
-        'vendor/lib64/libpowerhal.so',
         'vendor/lib64/librt_extamp_intf.so',
     ): blob_fixup()
         .replace_needed('libtinyxml2.so', 'libtinyxml2-v34.so'),

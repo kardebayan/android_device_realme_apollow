@@ -1546,7 +1546,6 @@ vendor/lib64/libmtkcam_sysutils.so
 vendor/lib64/libmtkcam_tuning_utils.so
 vendor/lib64/libmtkcam_ulog.so
 vendor/lib64/libmtkisp_metadata.so
-vendor/lib64/libmtkperf_client_vendor.so
 vendor/lib64/libnir_neon_driver_ndk.mtk.vndk.so;FIX_SONAME
 vendor/lib64/libocam_common.so
 vendor/lib64/liboplus.aishutter.so
@@ -2787,8 +2786,6 @@ vendor/lib/libh264enc_sa.ca7.so;DISABLE_CHECKELF
 vendor/lib/libhevce_sb.ca7.android.so;DISABLE_CHECKELF
 vendor/lib/libmp4enc_sa.ca7.so;DISABLE_CHECKELF
 vendor/lib/libmp4enc_xa.ca7.so;DISABLE_CHECKELF
-vendor/lib/libmtkperf_client_vendor.so
-vendor/lib/libpowerhalwrap_vendor.so
 vendor/lib/libthha.so;DISABLE_CHECKELF
 vendor/lib/libvcodec_oal.so;DISABLE_CHECKELF
 vendor/lib/libvcodec_utility.so
@@ -2909,7 +2906,6 @@ vendor/lib64/libneuroeara.so
 vendor/lib64/libneuron_adapter.so
 vendor/lib64/libneuron_platform.so
 vendor/lib64/libneuropilot_hal_utils.so
-vendor/lib64/libpowerhalwrap_vendor.so
 vendor/lib64/mt6833/libnir_neon_driver.so;SYMLINK=vendor/lib64/libnir_neon_driver.so
 vendor/lib64/vendor.mediatek.hardware.apuware.utils@2.0.so
 
@@ -2948,8 +2944,6 @@ odm/etc/init/vendor.oplus.hardware.gameopt@1.0-service.rc
 odm/etc/init/vendor.oplus.hardware.olc@2.0-service.rc
 odm/etc/init/vendor.oplus.hardware.rpmh@2.0-service.rc
 odm/etc/orms/orms_permission_config.xml
-odm/etc/powerhal/power_app_cfg.xml
-odm/etc/powerhal/powercontable.xml
 odm/etc/vintf/manifest/manifest_oplus_gameopt.xml
 odm/etc/vintf/manifest/manifest_oplus_rpmh-V20.xml
 odm/etc/vintf/manifest/ormsHalService-default.xml
@@ -2972,33 +2966,17 @@ odm/lib64/vendor.oplus.hardware.orms.ormsHalService@1.0.so
 odm/lib64/vendor.oplus.hardware.ormsHalService-V1-ndk_platform.so
 odm/lib64/vendor.oplus.hardware.rpmh@2.0.so
 vendor/bin/gbe
-vendor/bin/hw/vendor.mediatek.hardware.mtkpower@1.0-service
 vendor/etc/fstb.cfg
 vendor/etc/gbe.cfg
 vendor/etc/init/bootperf.rc
 vendor/etc/init/gbe.rc
 vendor/etc/init/init.fpsgo.rc
-vendor/etc/init/vendor.mediatek.hardware.mtkpower@1.0-init.rc
-vendor/etc/init/vendor.mediatek.hardware.mtkpower@1.0-service.rc
-vendor/etc/power_app_cfg.xml
-vendor/etc/powercontable.xml
-vendor/etc/powerscntbl.xml
-vendor/etc/vintf/manifest/power-default.xml:vendor/etc/vintf/manifest/power-mtk.xml
-vendor/lib/hw/vendor.mediatek.hardware.mtkpower@1.2-impl.so
 vendor/lib/libbluetooth_audio_session_mediatek.so
-vendor/lib/libperfctl_vendor.so
-vendor/lib/libpower_timer.so
-vendor/lib/libpowerhal.so
 vendor/lib/vendor.mediatek.hardware.bluetooth.audio@2.1.so
 vendor/lib/vendor.mediatek.hardware.bluetooth.audio@2.2.so
 vendor/lib/vendor.mediatek.hardware.netdagent@1.0.so
-vendor/lib64/android.hardware.power-service-mediatek.so
-vendor/lib64/hw/vendor.mediatek.hardware.mtkpower@1.2-impl.so
 vendor/lib64/libbluetooth_audio_session_mediatek.so
 vendor/lib64/libmtcloader.so
-vendor/lib64/libperfctl_vendor.so
-vendor/lib64/libpower_timer.so
-vendor/lib64/libpowerhal.so
 vendor/lib64/vendor.mediatek.hardware.bluetooth.audio@2.1.so
 vendor/lib64/vendor.mediatek.hardware.bluetooth.audio@2.2.so
 vendor/lib64/vendor.mediatek.hardware.netdagent@1.0.so
