@@ -152,10 +152,15 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += \
     libavservices_minijail_vendor
 
+# NrMode
+PRODUCT_PACKAGES += \
+    NrMode
+
 # Overlays
 PRODUCT_ENFORCE_RRO_TARGETS := *
 
 PRODUCT_PACKAGES += \
+    CarrierConfigOverlayApollow \
     FrameworkOverlayApollow \
     SettingsOverlayApollow \
     SystemUIOverlayApollow

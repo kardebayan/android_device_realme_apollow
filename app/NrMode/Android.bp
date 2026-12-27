@@ -1,0 +1,26 @@
+//
+// SPDX-FileCopyrightText: The LineageOS Project
+// SPDX-License-Identifier: Apache-2.0
+//
+
+android_app {
+    name: "NrMode",
+
+    srcs: [
+        "src/**/*.kt",
+    ],
+
+    certificate: "platform",
+    platform_apis: true,
+    system_ext_specific: true,
+    required: [
+        "weak-network-config",
+    ],
+}
+
+prebuilt_etc {
+    name: "weak-network-config",
+    src: "weak-network-config.xml",
+    filename_from_src: true,
+    system_ext_specific: true,
+}

@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<carrier_config_list>
+    <!-- Jio -->
+    <carrier_config mcc="405" mnc="840">
+        <int name="carrier_oplus_auto_nr_mode" value="3" />
+        <int name="carrier_oplus_auto_nr_mode_sub" value="3" />
+    </carrier_config>
+    <carrier_config mcc="405" mnc="854">
+        <int name="carrier_oplus_auto_nr_mode" value="3" />
+        <int name="carrier_oplus_auto_nr_mode_sub" value="3" />
+    </carrier_config>
+    <carrier_config mcc="405" mnc="855">
+        <int name="carrier_oplus_auto_nr_mode" value="3" />
+        <int name="carrier_oplus_auto_nr_mode_sub" value="3" />
+    </carrier_config>
+    <carrier_config mcc="405" mnc="856">
+        <int name="carrier_oplus_auto_nr_mode" value="3" />
+        <int name="carrier_oplus_auto_nr_mode_sub" value="3" />
+    </carrier_config>
+    <carrier_config mcc="405" mnc="857">
+        <int name="carrier_oplus_auto_nr_mode" value="3" />
+        <int name="carrier_oplus_auto_nr_mode_sub" value="3" />
+    </carrier_config>
+    <carrier_config mcc="405" mnc="858">
+        <int name="carrier_oplus_auto_nr_mode" value="3" />
+        <int name="carrier_oplus_auto_nr_mode_sub" value="3" />
+    </carrier_config>
+    <carrier_config mcc="405" mnc="859">
+        <int name="carrier_oplus_auto_nr_mode" value="3" />
+        <int name="carrier_oplus_auto_nr_mode_sub" value="3" />
+    </carrier_config>
+    <carrier_config mcc="405" mnc="860">
+        <int name="carrier_oplus_auto_nr_mode" value="3" />
+        <int name="carrier_oplus_auto_nr_mode_sub" value="3" />
+    </carrier_config>
+    <carrier_config mcc="405" mnc="861">
+        <int name="carrier_oplus_auto_nr_mode" value="3" />
+        <int name="carrier_oplus_auto_nr_mode_sub" value="3" />
+    </carrier_config>
+    <carrier_config mcc="405" mnc="862">
+        <int name="carrier_oplus_auto_nr_mode" value="3" />
+        <int name="carrier_oplus_auto_nr_mode_sub" value="3" />
+    </carrier_config>
+    <carrier_config mcc="405" mnc="863">
+        <int name="carrier_oplus_auto_nr_mode" value="3" />
+        <int name="carrier_oplus_auto_nr_mode_sub" value="3" />
+    </carrier_config>
+    <carrier_config mcc="405" mnc="864">
+        <int name="carrier_oplus_auto_nr_mode" value="3" />
+        <int name="carrier_oplus_auto_nr_mode_sub" value="3" />
+    </carrier_config>
+    <carrier_config mcc="405" mnc="865">
+        <int name="carrier_oplus_auto_nr_mode" value="3" />
+        <int name="carrier_oplus_auto_nr_mode_sub" value="3" />
+    </carrier_config>
+    <carrier_config mcc="405" mnc="866">
+        <int name="carrier_oplus_auto_nr_mode" value="3" />
+        <int name="carrier_oplus_auto_nr_mode_sub" value="3" />
+    </carrier_config>
+    <carrier_config mcc="405" mnc="867">
+        <int name="carrier_oplus_auto_nr_mode" value="3" />
+        <int name="carrier_oplus_auto_nr_mode_sub" value="3" />
+    </carrier_config>
+    <carrier_config mcc="405" mnc="868">
+        <int name="carrier_oplus_auto_nr_mode" value="3" />
+        <int name="carrier_oplus_auto_nr_mode_sub" value="3" />
+    </carrier_config>
+    <carrier_config mcc="405" mnc="869">
+        <int name="carrier_oplus_auto_nr_mode" value="3" />
+        <int name="carrier_oplus_auto_nr_mode_sub" value="3" />
+    </carrier_config>
+    <carrier_config mcc="405" mnc="870">
+        <int name="carrier_oplus_auto_nr_mode" value="3" />
+        <int name="carrier_oplus_auto_nr_mode_sub" value="3" />
+    </carrier_config>
+    <carrier_config mcc="405" mnc="871">
+        <int name="carrier_oplus_auto_nr_mode" value="3" />
+        <int name="carrier_oplus_auto_nr_mode_sub" value="3" />
+    </carrier_config>
+    <carrier_config mcc="405" mnc="872">
+        <int name="carrier_oplus_auto_nr_mode" value="3" />
+        <int name="carrier_oplus_auto_nr_mode_sub" value="3" />
+    </carrier_config>
+    <carrier_config mcc="405" mnc="873">
+        <int name="carrier_oplus_auto_nr_mode" value="3" />
+        <int name="carrier_oplus_auto_nr_mode_sub" value="3" />
+    </carrier_config>
+    <carrier_config mcc="405" mnc="874">
+        <int name="carrier_oplus_auto_nr_mode" value="3" />
+        <int name="carrier_oplus_auto_nr_mode_sub" value="3" />
+    </carrier_config>
+    <!-- Airtel -->
+    <carrier_config mcc="404" mnc="00">
+        <int name="carrier_oplus_auto_nr_mode" value="3" />
+        <int name="carrier_oplus_auto_nr_mode_sub" value="3" />
+    </carrier_config>
+    <carrier_config mcc="404" mnc="02">
+        <int name="carrier_oplus_auto_nr_mode" value="3" />
+        <int name="carrier_oplus_auto_nr_mode_sub" value="3" />
+    </carrier_config>
+    <carrier_config mcc="404" mnc="03">
+        <int name="carrier_oplus_auto_nr_mode" value="3" />
+        <int name="carrier_oplus_auto_nr_mode_sub" value="3" />
+    </carrier_config>
+    <carrier_config mcc="404" mnc="10">
+        <int name="carrier_oplus_auto_nr_mode" value="3" />
+        <int name="carrier_oplus_auto_nr_mode_sub" value="3" />
+    </carrier_config>
+    <carrier_config mcc="404" mnc="16">
+        <int name="carrier_oplus_auto_nr_mode" value="3" />
+        <int name="carrier_oplus_auto_nr_mode_sub" value="3" />
+    </carrier_config>
+    <carrier_config mcc="404" mnc="31">
+        <int name="carrier_oplus_auto_nr_mode" value="3" />
+        <int name="carrier_oplus_auto_nr_mode_sub" value="3" />
+    </carrier_config>
+    <carrier_config mcc="404" mnc="40">
+        <int name="carrier_oplus_auto_nr_mode" value="3" />
+        <int name="carrier_oplus_auto_nr_mode_sub" value="3" />
+    </carrier_config>
+    <carrier_config mcc="404" mnc="45">
+        <int name="carrier_oplus_auto_nr_mode" value="3" />
+        <int name="carrier_oplus_auto_nr_mode_sub" value="3" />
+    </carrier_config>
+    <carrier_config mcc="404" mnc="49">
+        <int name="carrier_oplus_auto_nr_mode" value="3" />
+        <int name="carrier_oplus_auto_nr_mode_sub" value="3" />
+    </carrier_config>
+    <carrier_config mcc="404" mnc="70">
+        <int name="carrier_oplus_auto_nr_mode" value="3" />
+        <int name="carrier_oplus_auto_nr_mode_sub" value="3" />
+    </carrier_config>
+    <carrier_config mcc="404" mnc="90">
+        <int name="carrier_oplus_auto_nr_mode" value="3" />
+        <int name="carrier_oplus_auto_nr_mode_sub" value="3" />
+    </carrier_config>
+    <carrier_config mcc="404" mnc="92">
+        <int name="carrier_oplus_auto_nr_mode" value="3" />
+        <int name="carrier_oplus_auto_nr_mode_sub" value="3" />
+    </carrier_config>
+    <carrier_config mcc="404" mnc="93">
+        <int name="carrier_oplus_auto_nr_mode" value="3" />
+        <int name="carrier_oplus_auto_nr_mode_sub" value="3" />
+    </carrier_config>
+    <carrier_config mcc="404" mnc="94">
+        <int name="carrier_oplus_auto_nr_mode" value="3" />
+        <int name="carrier_oplus_auto_nr_mode_sub" value="3" />
+    </carrier_config>
+    <carrier_config mcc="404" mnc="95">
+        <int name="carrier_oplus_auto_nr_mode" value="3" />
+        <int name="carrier_oplus_auto_nr_mode_sub" value="3" />
+    </carrier_config>
+    <carrier_config mcc="404" mnc="96">
+        <int name="carrier_oplus_auto_nr_mode" value="3" />
+        <int name="carrier_oplus_auto_nr_mode_sub" value="3" />
+    </carrier_config>
+    <carrier_config mcc="404" mnc="97">
+        <int name="carrier_oplus_auto_nr_mode" value="3" />
+        <int name="carrier_oplus_auto_nr_mode_sub" value="3" />
+    </carrier_config>
+    <carrier_config mcc="404" mnc="98">
+        <int name="carrier_oplus_auto_nr_mode" value="3" />
+        <int name="carrier_oplus_auto_nr_mode_sub" value="3" />
+    </carrier_config>
+    <carrier_config mcc="405" mnc="51">
+        <int name="carrier_oplus_auto_nr_mode" value="3" />
+        <int name="carrier_oplus_auto_nr_mode_sub" value="3" />
+    </carrier_config>
+    <carrier_config mcc="405" mnc="52">
+        <int name="carrier_oplus_auto_nr_mode" value="3" />
+        <int name="carrier_oplus_auto_nr_mode_sub" value="3" />
+    </carrier_config>
+    <carrier_config mcc="405" mnc="53">
+        <int name="carrier_oplus_auto_nr_mode" value="3" />
+        <int name="carrier_oplus_auto_nr_mode_sub" value="3" />
+    </carrier_config>
+    <carrier_config mcc="405" mnc="54">
+        <int name="carrier_oplus_auto_nr_mode" value="3" />
+        <int name="carrier_oplus_auto_nr_mode_sub" value="3" />
+    </carrier_config>
+    <carrier_config mcc="405" mnc="55">
+        <int name="carrier_oplus_auto_nr_mode" value="3" />
+        <int name="carrier_oplus_auto_nr_mode_sub" value="3" />
+    </carrier_config>
+    <carrier_config mcc="405" mnc="56">
+        <int name="carrier_oplus_auto_nr_mode" value="3" />
+        <int name="carrier_oplus_auto_nr_mode_sub" value="3" />
+    </carrier_config>
+</carrier_config_list>
