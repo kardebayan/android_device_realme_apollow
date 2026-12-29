@@ -108,6 +108,7 @@ persist.vendor.mtk_wfc_support=1
 persist.vendor.vilte_support=1
 persist.vendor.viwifi_support=1
 persist.vendor.volte_support=1
+persist.vendor.vt.sink.avsync.enable=0
 
 # LMK
 ro.lmk.downgrade_pressure=60
