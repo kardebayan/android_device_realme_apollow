@@ -311,7 +311,6 @@ odm/lib64/ov64b_mipi_raw_apollof_tuning.so
 odm/lib64/s5k3p9sp_mipi_raw_apollof_IdxMgr.so
 odm/lib64/s5k3p9sp_mipi_raw_apollof_tuning.so
 odm/lib64/vendor.oplus.hardware.cammidasservice@1.0.so
-odm/lib64/vendor.oplus.hardware.commondcs@1.0.so
 odm/lib64/vendor.oplus.hardware.orms@1.0.so
 vendor/bin/hw/camerahalserver
 vendor/etc/init/camerahalserver.rc
