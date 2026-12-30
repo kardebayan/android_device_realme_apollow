@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<displayConfiguration>
+    <!-- Panel level / 4095 and its nits, from stock display_brightness_config_tm2048.xml -->
+    <screenBrightnessMap interpolation="linear">
+        <point>
+            <value>0.003175</value>
+            <nits>3.34</nits>
+        </point>
+        <point>
+            <value>0.006349</value>
+            <nits>5.27</nits>
+        </point>
+        <point>
+            <value>0.012210</value>
+            <nits>8.89</nits>
+        </point>
+        <point>
+            <value>0.024420</value>
+            <nits>16.70</nits>
+        </point>
+        <point>
+            <value>0.048840</value>
+            <nits>32.73</nits>
+        </point>
+        <point>
+            <value>0.097680</value>
+            <nits>65.00</nits>
+        </point>
+        <point>
+            <value>0.200977</value>
+            <nits>132.30</nits>
+        </point>
+        <point>
+            <value>0.293040</value>
+            <nits>191.01</nits>
+        </point>
+        <point>
+            <value>0.390720</value>
+            <nits>251.46</nits>
+        </point>
+        <point>
+            <value>0.488400</value>
+            <nits>310.40</nits>
+        </point>
+        <point>
+            <value>0.586081</value>
+            <nits>367.44</nits>
+        </point>
+        <point>
+            <value>0.683761</value>
+            <nits>423.17</nits>
+        </point>
+        <point>
+            <value>0.800000</value>
+            <nits>487.57</nits>
+        </point>
+        <point>
+            <value>0.879121</value>
+            <nits>530.20</nits>
+        </point>
+        <point>
+            <value>0.959951</value>
+            <nits>573.01</nits>
+        </point>
+        <point>
+            <value>1.000000</value>
+            <nits>594.36</nits>
+        </point>
+    </screenBrightnessMap>
+
+    <!-- Levels above 3276 are only used in sunlight -->
+    <highBrightnessMode enabled="true">
+        <transitionPoint>0.800000</transitionPoint>
+        <minimumLux>10000</minimumLux>
+        <timing>
+            <timeWindowSecs>1800</timeWindowSecs>
+            <timeMaxSecs>300</timeMaxSecs>
+            <timeMinSecs>60</timeMinSecs>
+        </timing>
+    </highBrightnessMode>
+</displayConfiguration>
